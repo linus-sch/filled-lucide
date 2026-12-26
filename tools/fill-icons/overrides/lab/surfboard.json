@@ -1,1 +1,13 @@
-{"close":[1],"layers":[{"units":[1],"mode":"fill"},{"units":[0],"mode":"cut"}]}
+{
+  "noClose": true,
+  "close": [1],
+  "extra": [
+    "M16 17.5l-.6 2.2a7 7 0 0 1-2.2 3.1.7.7 0 0 1-1.1-.4L11 20z",
+    "M18 6L7 17"
+  ],
+  "layers": [
+    {"units":[1],"mode":"fill"},
+    {"units":[3],"mode":"fill","area":true},
+    {"units":[4],"mode":"cut"}
+  ]
+}

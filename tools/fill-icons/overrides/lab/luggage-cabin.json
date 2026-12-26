@@ -1,4 +1,8 @@
 {
+  "extra": [
+    "M10 11v6",
+    "M14 11v6"
+  ],
   "layers": [
     {
       "units": [3],
@@ -9,7 +13,7 @@
       "mode": "stroke"
     },
     {
-      "units": [4],
+      "units": [7, 8],
       "mode": "cut"
     }
   ]

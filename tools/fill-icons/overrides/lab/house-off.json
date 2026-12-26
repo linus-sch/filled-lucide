@@ -1,1 +1,20 @@
-{"off":"house-roof"}
+{
+  "noClose": true,
+  "off": false,
+  "slash": true,
+  "extra": [
+    "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",
+    "M9 25V14a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v11z"
+  ],
+  "layers": [
+    {
+      "units": [5],
+      "mode": "fill"
+    },
+    {
+      "units": [6],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

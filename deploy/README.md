@@ -36,7 +36,7 @@ pnpm cdn:dev
 | `/lucide-filled-vs-outline/`                 | Filled and outline comparison                                          |
 | `/docs/`, `/changelog/`                      | Getting started, common questions and project updates                  |
 | `/packages/`                                 | All published framework packages                                       |
-| `/icons/<name>.svg`                          | One filled icon, ~1.3 kB                                               |
+| `/icons/<name>.svg`                          | One filled icon, ~0.6 kB                                               |
 | `/lab/<name>.svg`                            | Lab icons, filled                                                      |
 | `/outline/icons/<name>.svg`                  | Original Lucide outline icon                                           |
 | `/outline/lab/<name>.svg`                    | Original Lucide Lab outline icon                                       |

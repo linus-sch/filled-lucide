@@ -1,1 +1,11 @@
-{"layers":[{"units":[0],"mode":"fill"},{"units":[4],"mode":"stroke"},{"units":[3],"mode":"cut"}]}
+{
+  "extra": [
+    "M9 14h6a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2z"
+  ],
+  "layers": [
+    {"units": [0], "mode": "fill"},
+    {"units": [4], "mode": "stroke"},
+    {"units": [5], "mode": "cut"},
+    {"units": [1], "mode": "cut"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "noClose": true,
+  "extra": [
+    "M9 2L12.2 2L15.1 24H9z"
+  ],
+  "layers": [
+    {
+      "units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        7
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        6
+      ],
+      "mode": "fill"
+    }
+  ]
+}

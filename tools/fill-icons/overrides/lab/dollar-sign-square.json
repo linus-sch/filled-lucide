@@ -1,0 +1,17 @@
+{
+  "noClose": true,
+  "extra": [
+    "M12 6v2",
+    "M12 16v2"
+  ],
+  "layers": [
+    {
+      "units": [0],
+      "mode": "fill"
+    },
+    {
+      "units": [2, 3, 4],
+      "mode": "cut"
+    }
+  ]
+}

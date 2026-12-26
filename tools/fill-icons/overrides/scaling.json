@@ -1,1 +1,13 @@
-{ "noClose": true, "close": [{ "unit": 0, "via": [[21, 3]] }], "layers": [{ "units": [0, 2], "mode": "fill" }, { "units": [1, 3], "mode": "cut" }] }
+{
+  "noClose": true,
+  "extra": [
+    "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+    "M7.5 16.5l9-9",
+    "M12 7.5h4.5V12",
+    "M7.5 12v4.5H12"
+  ],
+  "layers": [
+    { "units": [4], "mode": "fill" },
+    { "units": [5, 6, 7], "mode": "cut" }
+  ]
+}

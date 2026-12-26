@@ -1,0 +1,22 @@
+{
+  "off": false,
+  "slash": true,
+  "extra": [
+    "M12 2a7 7 0 0 1 7 7v6a7 7 0 0 1-14 0V9a7 7 0 0 1 7-7z",
+    "M12 5.75v.25"
+  ],
+  "layers": [
+    {
+      "units": [
+        4
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        5
+      ],
+      "mode": "cut"
+    }
+  ]
+}

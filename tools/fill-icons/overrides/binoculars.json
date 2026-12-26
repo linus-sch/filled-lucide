@@ -1,0 +1,9 @@
+{
+  "noClose": true,
+  "extra": ["M10 10h4v4h-4z", "M0 17h24"],
+  "layers": [
+    { "units": [1, 2, 4, 5], "mode": "fill" },
+    { "units": [6], "mode": "fill", "area": true },
+    { "units": [7], "mode": "cut" }
+  ]
+}

@@ -8,11 +8,11 @@ Filled (solid) versions of every [Lucide](https://lucide.dev) icon for vanilla J
 ## Installation
 
 ```sh
-pnpm add @filled-lucide/js@next
+pnpm add @filled-lucide/js
 ```
 
 ```sh
-npm install @filled-lucide/js@next
+npm install @filled-lucide/js
 ```
 
 ## Usage
@@ -33,12 +33,11 @@ npm install @filled-lucide/js@next
 Install this package under the upstream name to switch an entire app, including libraries that import `lucide` (such as shadcn/ui), to filled icons without changing an import:
 
 ```sh
-pnpm add lucide@npm:@filled-lucide/js@next
+pnpm add lucide@npm:@filled-lucide/js
 ```
 
-The current filled-only release is `1.52.1-filled.3`, available under `next`.
-It uses the icon set from `lucide@1.52.0` with the filled icon improvements.
-Stable releases follow upstream Lucide versions.
+The current release is `1.52.2`. It has the icon set of `lucide@1.52.0` with the
+filled drawings redrawn and optimized. Versions otherwise follow upstream Lucide.
 
 ## Migrating from `filled-lucide`
 

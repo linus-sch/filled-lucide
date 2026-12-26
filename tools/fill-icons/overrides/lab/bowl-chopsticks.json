@@ -1,1 +1,22 @@
-{"extra":["M13 2 11.4 8","M22 2l-4.9 6.7"],"layers":[{"units":[2,3],"mode":"fill"},{"units":[0,1],"mode":"cut"},{"units":[4,5],"mode":"stroke"}]}
+{
+  "noClose": true,
+  "close": [3],
+  "extra": [
+    "M3 12a9 4 0 1 0 18 0 9 4 0 1 0-18 0z"
+  ],
+  "layers": [
+    {
+      "units": [3],
+      "mode": "fill"
+    },
+    {
+      "units": [4],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [2, 0, 1],
+      "mode": "stroke"
+    }
+  ]
+}

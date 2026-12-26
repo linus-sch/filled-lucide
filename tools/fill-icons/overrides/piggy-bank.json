@@ -1,0 +1,9 @@
+{
+  "extra": [
+    "M9.5 8h3"
+  ],
+  "layers": [
+    { "units": [0, 1, 2], "mode": "auto" },
+    { "units": [3], "mode": "cut" }
+  ]
+}

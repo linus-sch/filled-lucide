@@ -1,9 +1,32 @@
 {
   "noClose": true,
-  "extra": ["M6 8v11.6", "M18 8v11.6"],
-  "close": [0, 1],
+  "close": [
+    0,
+    1
+  ],
+  "extra": [
+    "M5.25 8.5a.75.75 0 0 1 1.5 0V24h-1.5z",
+    "M17.25 8.5a.75.75 0 0 1 1.5 0V24h-1.5z",
+    "M4 20.01h2V24H4z",
+    "M18 20.01h2V24h-2z"
+  ],
   "layers": [
-    {"units": [0, 1], "mode": "fill"},
-    {"units": [2, 3], "mode": "cut"}
+    {
+      "units": [
+        0,
+        1
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "mode": "carve",
+      "area": true
+    }
   ]
 }

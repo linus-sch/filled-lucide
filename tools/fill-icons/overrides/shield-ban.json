@@ -1,0 +1,9 @@
+{
+  "extra": [
+    "M7 7l9.5 9.5"
+  ],
+  "layers": [
+    { "units": [0], "mode": "fill" },
+    { "units": [2], "mode": "cut" }
+  ]
+}

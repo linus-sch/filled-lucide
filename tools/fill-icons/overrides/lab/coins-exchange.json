@@ -1,0 +1,17 @@
+{
+  "noClose": true,
+  "extra": [
+    "M17.5 4.5h.75v3",
+    "M5.5 16.5h.75v3"
+  ],
+  "layers": [
+    {
+      "units": [0, 1, 2, 3, 4, 5],
+      "mode": "auto"
+    },
+    {
+      "units": [6, 7],
+      "mode": "cut"
+    }
+  ]
+}

@@ -1,1 +1,21 @@
-{"layers":[{"units":[2],"mode":"fill"},{"units":[3],"mode":"cut"}]}
+{
+  "extra": [
+    "M0 14h12"
+  ],
+  "layers": [
+    {
+      "units": [
+        2
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        0,
+        1,
+        4
+      ],
+      "mode": "cut"
+    }
+  ]
+}

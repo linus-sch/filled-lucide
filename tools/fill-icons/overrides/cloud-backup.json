@@ -1,5 +1,12 @@
 {
   "base": "cloud",
-  "move": [{ "units": [1, 2], "to": [12, 13], "scale": 0.7 }],
-  "layers": [{ "units": [1, 2], "mode": "cut" }]
+  "noClose": true,
+  "extra": [
+    "M7.569 14.875A4.25 4.25 0 1 0 8.138 9.856",
+    "M6.85 8.55L6.85 11.65L9.95 11.65z"
+  ],
+  "layers": [
+    { "units": [3], "mode": "cut" },
+    { "units": [4], "mode": "carve", "area": true, "grow": 0.6 }
+  ]
 }

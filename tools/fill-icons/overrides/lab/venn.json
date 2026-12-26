@@ -1,23 +1,11 @@
 {
- "noClose": true,
- "extra": [
-  "M12 7.53a6 6 0 0 1 0 8.94",
-  "M12 7.53a6 6 0 0 0 0 8.94"
- ],
- "layers": [
-  {
-   "units": [
-    0,
-    1
-   ],
-   "mode": "fill"
-  },
-  {
-   "units": [
-    2,
-    3
-   ],
-   "mode": "cut"
-  }
- ]
+  "noClose": true,
+  "extra": [
+    "M12 7.53a6 6 0 0 1 0 8.94a6 6 0 0 1 0-8.94z"
+  ],
+  "layers": [
+    {"units":[0,1],"mode":"fill"},
+    {"units":[2],"mode":"carve","area":true,"grow":2.5},
+    {"units":[2],"mode":"fill","area":true,"grow":1}
+  ]
 }

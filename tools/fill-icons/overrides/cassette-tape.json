@@ -1,1 +1,37 @@
-{"noClose": true, "layers": [{"units": [0], "mode": "fill"}, {"units": [1, 2, 3, 4], "mode": "cut"}]}
+{
+  "noClose": true,
+  "extra": [
+    "M8 7h8a3 3 0 0 1 0 6H8a3 3 0 0 1 0-6z",
+    "M8 8.5a1.5 1.5 0 1 0 0 3a1.5 1.5 0 1 0 0-3z",
+    "M16 8.5a1.5 1.5 0 1 0 0 3a1.5 1.5 0 1 0 0-3z"
+  ],
+  "layers": [
+    {
+      "units": [
+        0
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        5
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        6,
+        7
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "cut"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "noClose": true,
+  "extra": [
+    "M6 2H18a1 1 0 0 1 1 1V6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z",
+    "M8 8.5H16V12H8z",
+    "M10 15h4v2h-4z"
+  ],
+  "layers": [
+    {
+      "units": [3, 4],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [2],
+      "mode": "fill"
+    },
+    {
+      "units": [5],
+      "mode": "carve"
+    }
+  ]
+}

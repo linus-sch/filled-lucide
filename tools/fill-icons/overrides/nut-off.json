@@ -1,0 +1,11 @@
+{
+  "base": "nut",
+  "off": false,
+  "slash": true,
+  "extra": [
+    "M17.7 13.1L21 13.1L21 18L17.7 14.5Z"
+  ],
+  "layers": [
+    { "units": [6], "mode": "carve", "area": true }
+  ]
+}

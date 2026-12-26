@@ -1,1 +1,14 @@
-{ "noClose": true, "layers": [{ "units": [3, 4], "mode": "fill" }, { "units": [0, 1, 2], "mode": "stroke" }] }
+{
+  "noClose": true,
+  "extra": [
+    "M9 11a2 2 0 0 1 2-2h2a2 2 0 0 1 1.99 1.81L18 10a6 6 0 0 0-6 6 1 1 0 0 1-1 1H9z",
+    "M5 17h.01",
+    "M19 17h.01"
+  ],
+  "layers": [
+    { "units": [5], "mode": "fill" },
+    { "units": [0, 1, 2], "mode": "stroke" },
+    { "units": [3, 4], "mode": "fill" },
+    { "units": [6, 7], "mode": "cut" }
+  ]
+}

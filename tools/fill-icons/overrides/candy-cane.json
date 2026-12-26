@@ -1,0 +1,10 @@
+{
+  "noClose": true,
+  "extra": [
+    "M17.4 9.4L12.6 .8"
+  ],
+  "layers": [
+    { "units": [3], "mode": "fill" },
+    { "units": [0, 2, 4, 5], "mode": "cut" }
+  ]
+}

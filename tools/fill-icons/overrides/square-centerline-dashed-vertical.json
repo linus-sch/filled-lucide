@@ -1,0 +1,25 @@
+{
+  "noClose": true,
+  "close": [
+    0,
+    1
+  ],
+  "layers": [
+    {
+      "units": [
+        0,
+        1
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "mode": "stroke"
+    }
+  ]
+}

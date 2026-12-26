@@ -1,0 +1,15 @@
+{
+  "off": false,
+  "slash": true,
+  "noClose": true,
+  "extra": [
+    "M3 11h3v6H3a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2z",
+    "M8 11h13a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H8z",
+    "M18 8c0-2.5-2-2.5-2-5",
+    "M22 8c0-2.5-2-2.5-2-5"
+  ],
+  "layers": [
+    { "units": [6, 7], "mode": "fill", "area": true },
+    { "units": [8, 9], "mode": "stroke" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "extra": [
+    "M18 9.5a3.5 3.5 0 0 1-7 0a3.5 3.5 0 0 1 7 0z",
+    "M14.5 2v.75",
+    "M21.25 9.5H22",
+    "M19.27 4.73l.53-.53"
+  ],
+  "noClose": true,
+  "layers": [
+    { "units": [1], "mode": "fill" },
+    { "units": [5], "mode": "fill", "area": true },
+    { "units": [6, 7, 8], "mode": "stroke" }
+  ]
+}

@@ -1,1 +1,36 @@
-{ "layers": [{ "units": [4], "mode": "fill" }, { "units": [0, 2, 3], "mode": "stroke" }, { "units": [1, 5], "mode": "cut" }] }
+{
+  "extra": [
+    "M4 10H2.5A1.5 1.5 0 0 0 1 11.5v1A1.5 1.5 0 0 0 2.5 14H4z",
+    "M20 10h1.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5H20z"
+  ],
+  "layers": [
+    {
+      "units": [
+        4
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        6,
+        7
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        0
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        1,
+        5
+      ],
+      "mode": "cut",
+      "gap": 0.25
+    }
+  ]
+}

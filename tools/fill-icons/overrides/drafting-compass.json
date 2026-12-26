@@ -1,0 +1,31 @@
+{
+  "noClose": true,
+  "extra": [
+    "M12.98 6.74L21 21",
+    "M7.5 14a10 10 0 0 0 9 0",
+    "M10.9 5a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0z"
+  ],
+  "layers": [
+    {
+      "units": [
+        1,
+        3,
+        5
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        7
+      ],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

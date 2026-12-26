@@ -1,0 +1,11 @@
+{
+  "off": false,
+  "slash": true,
+  "base": "beer",
+  "extra": [
+    "M7.5 13h7v6.5h-7z"
+  ],
+  "layers": [
+    { "units": [8], "mode": "fill", "area": true }
+  ]
+}

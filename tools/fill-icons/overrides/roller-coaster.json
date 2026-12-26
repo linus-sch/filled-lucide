@@ -1,0 +1,15 @@
+{
+  "extra": [
+    "M5.25 8h1.25v11H5.25z",
+    "M10 9.5h1.25V19H10z",
+    "M14.75 15h1.25v4h-1.25z",
+    "M19.5 15h1.25v4H19.5z",
+    "M0 0H24V9H22a4 4 0 0 1-4 4C16 13 14 11.67 12 9S8 5 6 5a4 4 0 0 0-4 4H0z"
+  ],
+  "noClose": true,
+  "layers": [
+    { "units": [7, 8, 9, 10], "mode": "fill" },
+    { "units": [11], "mode": "carve", "area": true },
+    { "units": [6], "mode": "stroke", "gap": 1.25 }
+  ]
+}

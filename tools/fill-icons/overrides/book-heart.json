@@ -1,1 +1,1 @@
-{"base":"book","move":[{"units":[1],"to":[12,9]}],"layers":[{"units":[1],"mode":"carve"}]}
+{"base":"book","move":[{"units":[1],"to":[12,8.75],"scale":1.25}],"layers":[{"units":[1],"mode":"carve","area":true}]}

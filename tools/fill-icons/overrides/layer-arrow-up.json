@@ -1,8 +1,27 @@
 {
-  "close": [{ "unit": 1, "via": [[12, 8.8]] }],
+  "noClose": true,
+  "extra": [
+    "M12.83 9.18a2 2 0 0 0-1.66 0L2.6 13.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+  ],
   "layers": [
-    { "units": [1], "mode": "fill" },
-    { "units": [0], "mode": "xor" },
-    { "units": [2], "mode": "stroke" }
+    {
+      "units": [
+        3
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        0
+      ],
+      "mode": "stroke",
+      "gap": 1.5
+    },
+    {
+      "units": [
+        2
+      ],
+      "mode": "stroke"
+    }
   ]
 }

@@ -2,7 +2,8 @@
   "noClose": true,
   "extra": [
     "M6 5h12a4 4 0 0 1 4 4v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a4 4 0 0 1 4-4z",
-    "M6 5a4 4 0 0 1 4 4v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a4 4 0 0 1 4-4z"
+    "M6 5a4 4 0 0 1 4 4v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a4 4 0 0 1 4-4z",
+    "M15 7h5a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4v4a1 1 0 0 1-2 0V8a1 1 0 0 1 1-1z"
   ],
   "layers": [
     {
@@ -12,17 +13,12 @@
     {
       "units": [4],
       "mode": "fill",
-      "gap": true
+      "gap": 1.5
     },
     {
-      "units": [2],
-      "mode": "carve"
-    }
-  ],
-  "move": [
-    {
-      "units": [2],
-      "translate": [0.5, 2.5]
+      "units": [5],
+      "mode": "carve",
+      "area": true
     }
   ]
 }

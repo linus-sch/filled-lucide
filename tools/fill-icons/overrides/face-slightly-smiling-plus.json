@@ -1,1 +1,40 @@
-{"extra":["M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0z"],"layers":[{"units":[6],"mode":"fill"},{"units":[1,3,5],"mode":"cut"},{"units":[2,4],"mode":"stroke","gap":true}]}
+{
+  "noClose": true,
+  "extra": [
+    "M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0z",
+    "M13.75 5a5.25 5.25 0 1 1 10.5 0a5.25 5.25 0 1 1 -10.5 0z",
+    "M8 10.75v1",
+    "M14 10.75v1",
+    "M15.5 16a6 6 0 0 1-9 0"
+  ],
+  "layers": [
+    {
+      "units": [
+        6
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        7
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        8,
+        9,
+        10
+      ],
+      "mode": "cut"
+    },
+    {
+      "units": [
+        2,
+        4
+      ],
+      "mode": "stroke"
+    }
+  ]
+}

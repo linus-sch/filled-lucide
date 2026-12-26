@@ -1,10 +1,14 @@
 {
   "noClose": true,
   "close": [0, 3],
+  "extra": [
+    "M11.717 0.403L7.121 5",
+    "M23.597 12.283L19 16.879"
+  ],
   "layers": [
     { "units": [0, 3], "mode": "fill" },
-    { "units": [1, 2], "mode": "cut" },
-    { "units": [4], "mode": "fill", "gap": true },
+    { "units": [6, 7], "mode": "cut" },
+    { "units": [4], "mode": "fill", "gap": 1.5 },
     { "units": [5], "mode": "cut" }
   ]
 }

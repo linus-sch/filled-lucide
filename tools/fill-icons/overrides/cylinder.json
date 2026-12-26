@@ -1,8 +1,22 @@
 {
   "noClose": true,
-  "extra": ["M3 5v14a9 3 0 0 0 18 0V5a9 3 0 0 0-18 0z", "M3 5a9 3 0 0 0 18 0"],
+  "extra": [
+    "M3 5v14a9 3 0 0 0 18 0V5a9 3 0 0 0-18 0z",
+    "M3 5a9 3 0 1 0 18 0a9 3 0 1 0 -18 0z"
+  ],
   "layers": [
-    { "units": [2], "mode": "fill" },
-    { "units": [3], "mode": "cut" }
+    {
+      "units": [
+        2
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        3
+      ],
+      "mode": "fill",
+      "gap": 1.5
+    }
   ]
 }

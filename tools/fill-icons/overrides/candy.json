@@ -1,1 +1,9 @@
-{"noClose":true,"close":[2,4],"layers":[{"units":[3,2,4],"mode":"fill"}]}
+{
+  "noClose": true,
+  "close": [2,4],
+  "layers": [
+    { "units": [2, 4], "mode": "fill" },
+    { "units": [3], "mode": "fill", "gap": 1.25 },
+    { "units": [0, 1], "mode": "cut" }
+  ]
+}

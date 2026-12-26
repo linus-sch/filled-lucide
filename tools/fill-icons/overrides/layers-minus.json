@@ -1,7 +1,24 @@
 {
   "base": "layers",
-  "move": [{ "units": [1], "to": [12, 7], "scale": 0.7 }],
+  "noClose": true,
+  "move": [
+    {
+      "units": [
+        1
+      ],
+      "to": [
+        12,
+        7
+      ],
+      "scale": 0.7
+    }
+  ],
   "layers": [
-    { "units": [1], "mode": "cut" }
+    {
+      "units": [
+        1
+      ],
+      "mode": "cut"
+    }
   ]
 }

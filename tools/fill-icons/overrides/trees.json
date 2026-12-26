@@ -1,9 +1,12 @@
 {
-  "close": [3],
+  "extra": [
+    "M13 3L17 7.3a1 1 0 0 1-.8 1.7H16l3 3.3a1 1 0 0 1-.7 1.7H18l3 3.3a1 1 0 0 1-.7 1.7H12V9H9.8a1 1 0 0 1-.8-1.7z",
+    "M0 14h11v7H0z"
+  ],
   "layers": [
-    { "units": [3], "mode": "fill" },
+    { "units": [4], "mode": "fill" },
     { "units": [2], "mode": "stroke" },
-    { "units": [0], "mode": "fill", "gap": true },
-    { "units": [1], "mode": "stroke" }
+    { "units": [5], "mode": "carve", "area": true },
+    { "units": [0, 1], "mode": "fill", "gap": 1.5 }
   ]
 }

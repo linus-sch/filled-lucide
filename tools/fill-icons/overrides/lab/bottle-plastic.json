@@ -1,8 +1,17 @@
 {
   "noClose": true,
-  "close": [0],
+  "extra": [
+    "M11 1h2a2 2 0 0 1 2 2v.75H9V3a2 2 0 0 1 2-2z"
+  ],
   "layers": [
-    {"units": [0], "mode": "fill"},
-    {"units": [1], "mode": "fill", "gap": true}
+    {
+      "units": [2],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [1],
+      "mode": "fill"
+    }
   ]
 }

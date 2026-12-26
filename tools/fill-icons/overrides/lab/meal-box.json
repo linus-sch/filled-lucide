@@ -1,11 +1,24 @@
 {
   "extra": [
-    "M22.6 12c0 3.6-3 6.6-6.6 6.6H8c-3.6 0-6.6-3-6.6-6.6h1.2c0 2.9 2.5 5.4 5.4 5.4h8c2.9 0 5.4-2.5 5.4-5.4z"
+    "M0 13.5C3 17 6 17.75 12 17.75S21 17 24 13.5V15.25C21 18.5 18 19.25 12 19.25S3 18.5 0 15.25z"
   ],
   "layers": [
-    { "units": [0], "mode": "fill" },
-    { "units": [5], "mode": "carve", "area": true },
-    { "units": [2], "mode": "cut" },
-    { "units": [3, 4], "mode": "carve" }
+    {
+      "units": [0],
+      "mode": "fill"
+    },
+    {
+      "units": [5],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [2],
+      "mode": "cut"
+    },
+    {
+      "units": [3, 4],
+      "mode": "carve"
+    }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "off": false,
+  "slash": true,
+  "noClose": true,
+  "extra": [
+    "M2 10v3",
+    "M6 6v11",
+    "M10 3v18",
+    "M14 8v6",
+    "M18 5v13",
+    "M22 10v3"
+  ],
+  "layers": [
+    {
+      "units": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "mode": "stroke"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "noClose": true,
+  "close": [1,2],
+  "extra": [
+    "M8.38 14.5l2.7 6.85a1 1 0 0 0 1.84 0l2.7-6.85z"
+  ],
+  "layers": [
+    { "units": [3], "mode": "fill" },
+    { "units": [1, 2], "mode": "fill" }
+  ]
+}

@@ -1,1 +1,13 @@
-{"noClose":true,"extra":["M5 10l1.497-3.743A2 2 0 0 1 8.4 5h7.246a2 2 0 0 1 1.854 1.3L19 10z"],"layers":[{"units":[6,3],"mode":"fill"},{"units":[0,4,5],"mode":"stroke"},{"units":[1,2],"mode":"cut"}]}
+{
+  "noClose": true,
+  "extra": [
+    "M5 10l1.497-3.743A2 2 0 0 1 8.4 5h7.246a2 2 0 0 1 1.854 1.3L19 10z",
+    "M8.42 6h7.16a1 1 0 0 1 .93.63l1.07 2.69a.5.5 0 0 1-.46.68H6.88a.5.5 0 0 1-.46-.68l1.07-2.69A1 1 0 0 1 8.42 6z"
+  ],
+  "layers": [
+    { "units": [6, 3], "mode": "fill" },
+    { "units": [0, 4, 5], "mode": "stroke" },
+    { "units": [7], "mode": "carve", "area": true },
+    { "units": [1, 2], "mode": "cut" }
+  ]
+}

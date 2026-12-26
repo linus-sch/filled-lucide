@@ -1,0 +1,31 @@
+{
+  "extra": [
+    "M4 12a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z",
+    "M7.5 12a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z"
+  ],
+  "layers": [
+    {
+      "units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        5
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        6
+      ],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

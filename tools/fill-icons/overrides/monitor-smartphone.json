@@ -1,8 +1,45 @@
 {
-  "close": [{ "unit": 0, "via": [[18, 15]] }],
+  "close": [
+    {
+      "unit": 0,
+      "via": [
+        [
+          18,
+          15
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    "M18 18.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z"
+  ],
   "layers": [
-    { "units": [0], "mode": "fill" },
-    { "units": [1, 2], "mode": "stroke" },
-    { "units": [3], "mode": "fill", "gap": true }
+    {
+      "units": [
+        0
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        1,
+        2
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        3
+      ],
+      "mode": "fill",
+      "gap": 1.5
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "carve",
+      "area": true
+    }
   ]
 }

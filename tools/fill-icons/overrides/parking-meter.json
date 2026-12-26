@@ -1,7 +1,32 @@
 {
+  "extra": [
+    "M8.75 8.75a3.25 3.25 0 0 1 6.5 0z",
+    "M12 13v2.25",
+    "M11.35 9.8 13.6 5.7l1.1.6-2 3.5z"
+  ],
   "layers": [
-    { "units": [3], "mode": "fill" },
-    { "units": [0, 1, 4], "mode": "cut" },
-    { "units": [2], "mode": "stroke" }
+    {
+      "units": [3],
+      "mode": "fill"
+    },
+    {
+      "units": [5],
+      "mode": "carve",
+      "area": true,
+      "grow": 0.75
+    },
+    {
+      "units": [6],
+      "mode": "cut"
+    },
+    {
+      "units": [7],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [2],
+      "mode": "stroke"
+    }
   ]
 }

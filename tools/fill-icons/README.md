@@ -57,9 +57,14 @@ geometry — no tracing, no rasterisation, so the result stays crisp at any size
    hanging free at its other end — a monitor's stand, a lamp's pole, a tree's
    trunk — joins the silhouette rather than becoming a badge.
 5. **Refit curves** (`lib/fit.mjs`) — the boolean result is a dense polygon.
-   Long edges become `L` commands and runs of short arc chords are refitted with
-   Schneider's algorithm, so circles stay circular and straight edges stay
-   straight. SVGO then packs the path data.
+   Long edges become lines, runs of short chords on one circle become true `A`
+   arcs, and the rest is refitted with Schneider's algorithm, so circles stay
+   circular and straight edges stay straight. `lib/pack.mjs` then writes compact
+   relative path data.
+
+See [DESIGN.md](DESIGN.md) for what makes a good filled icon. Try override
+changes with `propose.mjs`, which draws into `proposal/` without touching the
+approved icons, and compare them with `compare.mjs`.
 
 Geometry alone cannot decide every icon. Three sets in `lib/overrides.mjs`
 cover the broad cases:

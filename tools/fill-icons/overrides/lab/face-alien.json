@@ -1,1 +1,18 @@
-{ "layers": [ { "units": [0], "mode": "fill" }, { "units": [1, 2], "mode": "carve" }, { "units": [1, 2], "mode": "stroke" } ] }
+{
+  "noClose": true,
+  "extra": [
+    "M5.1 9.1A3.9 2.4 45 1 0 10.7 14.7A3.9 2.4 45 1 0 5.1 9.1z",
+    "M18.9 9.1A3.9 2.4 135 1 1 13.3 14.7A3.9 2.4 135 1 1 18.9 9.1z"
+  ],
+  "layers": [
+    {
+      "units": [0],
+      "mode": "fill"
+    },
+    {
+      "units": [3, 4],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "off": false,
+  "slash": true,
+  "base": "fish",
+  "extra": [
+    "M16.5 12.25a1.5 1.5 0 1 1 3 0 1.5 1.5 0 1 1-3 0z",
+    "M17.6 11.2a1.1 1.1 0 1 1 2.2 0 1.1 1.1 0 1 1-2.2 0z"
+  ],
+  "layers": [
+    { "units": [10], "mode": "fill", "area": true },
+    { "units": [11], "mode": "carve", "area": true }
+  ]
+}

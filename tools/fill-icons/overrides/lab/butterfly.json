@@ -1,0 +1,20 @@
+{
+  "noClose": true,
+  "extra": [
+    "M12 10.5v14"
+  ],
+  "layers": [
+    {
+      "units": [2],
+      "mode": "fill"
+    },
+    {
+      "units": [0],
+      "mode": "stroke"
+    },
+    {
+      "units": [3],
+      "mode": "cut"
+    }
+  ]
+}

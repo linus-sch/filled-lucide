@@ -1,8 +1,11 @@
 {
   "noClose": true,
   "close": [0],
+  "extra": [
+    "M3 13a9 9 0 1 1 18 0 9 9 0 1 1-18 0z"
+  ],
   "layers": [
-    { "units": [0, 2], "mode": "fill" },
-    { "units": [1], "mode": "stroke" }
+    { "units": [3], "mode": "fill" },
+    { "units": [0, 2], "mode": "fill", "gap": 1.5 }
   ]
 }

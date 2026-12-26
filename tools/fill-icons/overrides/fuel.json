@@ -1,0 +1,10 @@
+{
+  "noClose": true,
+  "close": [1],
+  "extra": ["M6 5h5a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"],
+  "layers": [
+    { "units": [1], "mode": "fill" },
+    { "units": [0, 2], "mode": "stroke" },
+    { "units": [4], "mode": "carve", "area": true }
+  ]
+}

@@ -1,28 +1,20 @@
 {
   "base": "file",
-  "move": [
-    {
-      "units": [
-        2,
-        3
-      ],
-      "to": [
-        12,
-        13.5
-      ],
-      "scale": 0.8
-    }
+  "extra": [
+    "M18 13.5a6 6 0 1 0-12 0a6 6 0 1 0 12 0z",
+    "M12 10.25v3.25l2.25 1.25"
   ],
   "layers": [
     {
       "units": [
-        3
+        4
       ],
-      "mode": "carve"
+      "mode": "carve",
+      "area": true
     },
     {
       "units": [
-        2
+        5
       ],
       "mode": "stroke"
     }

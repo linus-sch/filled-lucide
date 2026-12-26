@@ -15,15 +15,15 @@
   "layers": [
     {
       "units": [
-        3
-      ],
-      "mode": "carve"
-    },
-    {
-      "units": [
         2
       ],
       "mode": "cut"
+    },
+    {
+      "units": [
+        3
+      ],
+      "mode": "carve"
     }
   ]
 }

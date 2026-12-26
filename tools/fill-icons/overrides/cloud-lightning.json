@@ -1,20 +1,12 @@
 {
+  "noClose": true,
   "extra": [
-    "M16.4 14.1H9.6a5.6 5.6 0 1 1 5.368-7.2h1.432a3.6 3.6 0 1 1 0 7.2Z",
-    "M13.5 15.5 11 19h3.5L12 22.5"
+    "M17 13H9a5.5 5.5 0 1 1 5.292-7h2.708a3.5 3.5 0 1 1 0 7z",
+    "M13.6 10.75 8.75 17.5H12L10.5 22.4l5.1-6.3h-3.25z"
   ],
   "layers": [
-    {
-      "units": [
-        2
-      ],
-      "mode": "fill"
-    },
-    {
-      "units": [
-        3
-      ],
-      "mode": "stroke"
-    }
+    { "units": [2], "mode": "fill" },
+    { "units": [3], "mode": "carve", "area": true, "grow": 2.1 },
+    { "units": [3], "mode": "fill", "area": true, "grow": 0.6 }
   ]
 }

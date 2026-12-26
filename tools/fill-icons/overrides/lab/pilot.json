@@ -1,1 +1,66 @@
-{"noClose":true,"close":[2,6,{"unit":5,"via":[[18,9],[6,9]]}],"extra":["M15.5 5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3z","M8.5 5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3z"],"layers":[{"units":[2,6,5,3,4],"mode":"fill"},{"units":[0,1],"mode":"cut"},{"units":[7,8],"mode":"fill"},{"units":[9,10],"mode":"carve"}]}
+{
+  "noClose": true,
+  "close": [
+    2,
+    6,
+    {
+      "unit": 5,
+      "via": [
+        [
+          18,
+          9
+        ],
+        [
+          6,
+          9
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    "M7 9h10v6a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3z",
+    "M13.25 6.5a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0z",
+    "M6.25 6.5a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0z"
+  ],
+  "layers": [
+    {
+      "units": [
+        2,
+        6,
+        5,
+        3,
+        4
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        9
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        7,
+        8
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        10,
+        11
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        0,
+        1
+      ],
+      "mode": "stroke"
+    }
+  ]
+}

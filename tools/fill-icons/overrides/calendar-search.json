@@ -1,1 +1,10 @@
-{"base":"calendar","move":[{"units":[5,2],"to":[12,15],"scale":0.85}],"layers":[{"units":[5,2],"mode":"cut"}]}
+{
+  "base": "calendar",
+  "extra": [
+    "M11 11a3 3 0 1 1 0 6a3 3 0 1 1 0 -6z",
+    "M13.25 16.25l2.75 2.75"
+  ],
+  "layers": [
+    {"units":[6,7],"mode":"cut"}
+  ]
+}

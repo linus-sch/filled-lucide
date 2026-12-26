@@ -1,0 +1,10 @@
+{
+  "noClose": true,
+  "extra": [
+    "M8.25 1.9V2a1 1 0 0 1 1 1v1a2.75 2.75 0 0 0 5.5 0V3a1 1 0 0 1 1-1v-.1z"
+  ],
+  "layers": [
+    {"units":[0],"mode":"fill"},
+    {"units":[1],"mode":"carve","area":true}
+  ]
+}

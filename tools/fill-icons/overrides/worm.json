@@ -1,1 +1,10 @@
-{ "keepOutline": true }
+{
+  "extra": [
+    "M17 17.5h.01"
+  ],
+  "layers": [
+    { "units": [2], "mode": "fill", "area": true, "grow": 0.5 },
+    { "units": [0, 1], "mode": "stroke" },
+    { "units": [3], "mode": "cut" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "extra": [
+    "M12 3a9 9 0 0 1 0 18z"
+  ],
+  "layers": [
+    {"units": [0], "mode": "fill"},
+    {"units": [2], "mode": "carve", "area": true}
+  ]
+}

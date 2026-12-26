@@ -1,8 +1,6 @@
 {
-  "noClose": true,
-  "close": [{ "unit": 0, "via": [[22, 5], [20, 3]] }],
+  "base": "message-square",
   "layers": [
-    { "units": [0], "mode": "fill" },
-    { "units": [1], "mode": "fill", "gap": true }
+    { "units": [1], "mode": "fill", "gap": 1.5 }
   ]
 }

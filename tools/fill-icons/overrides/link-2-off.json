@@ -1,0 +1,9 @@
+{
+  "off": false,
+  "slash": true,
+  "extra": ["M7 6H17a6 6 0 0 1 0 12H7A6 6 0 0 1 7 6z", "M8 12H16"],
+  "layers": [
+    { "units": [4], "mode": "fill", "area": true },
+    { "units": [5], "mode": "cut" }
+  ]
+}

@@ -1,7 +1,12 @@
 {
+  "noClose": true,
+  "extra": [
+    "M14 3v6",
+    "M15 8.051A7 5 0 0 1 20.859 12H16a1 1 0 0 1-1-1z"
+  ],
   "layers": [
     { "units": [3], "mode": "fill" },
-    { "units": [1], "mode": "xor" },
-    { "units": [0, 2, 4, 5, 6, 7], "mode": "stroke" }
+    { "units": [8, 0, 2, 4, 5, 6, 7], "mode": "stroke" },
+    { "units": [9], "mode": "carve", "area": true }
   ]
 }

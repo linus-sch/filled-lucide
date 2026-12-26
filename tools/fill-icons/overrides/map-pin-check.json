@@ -1,7 +1,22 @@
 {
-  "extra": ["M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0z"],
-  "move": [{ "units": [2], "to": [12, 10], "scale": 1 }],
+  "base": "map-pin",
+  "noClose": true,
+  "extra": [
+    "M13.75 18a5.25 5.25 0 1 0 10.5 0a5.25 5.25 0 1 0 -10.5 0z"
+  ],
   "layers": [
-    { "units": [3], "mode": "fill" }, { "units": [2], "mode": "cut" }
+    {
+      "units": [
+        3
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        2
+      ],
+      "mode": "stroke"
+    }
   ]
 }

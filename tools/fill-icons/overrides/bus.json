@@ -1,1 +1,16 @@
-{"noClose":true,"close":[3,{"unit":2,"via":[[20.3,7],[18,6],[4,6],[2,8]]}],"extra":["M7 18h.01","M16 18h.01"],"layers":[{"units":[3,5,4,6],"mode":"fill"},{"units":[2],"mode":"carve"},{"units":[3,0,1,2],"mode":"stroke"},{"units":[4,6],"mode":"fill"},{"units":[7,8],"mode":"cut"}]}
+{
+  "noClose": true,
+  "close": [3],
+  "extra": [
+    "M3 11V8a1 1 0 0 1 1-1h3v4z",
+    "M9 7h5v4H9z",
+    "M16 7h2c.7 0 1.24.4 1.44 1.1l.82 2.9H16z",
+    "M7 18h.01",
+    "M16 18h.01"
+  ],
+  "layers": [
+    { "units": [3, 4, 5, 6], "mode": "fill" },
+    { "units": [7, 8, 9], "mode": "carve", "area": true },
+    { "units": [10, 11], "mode": "cut" }
+  ]
+}

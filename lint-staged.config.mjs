@@ -6,8 +6,9 @@ const filenamesToAjvOption = (filenames) => filenames.map((filename) => `-d ${fi
 
 /** @satisfies {import('lint-staged').Config} */
 const config = {
+  // Filled icons are written optimized by `pnpm fill` and locked once approved,
+  // so nothing here may rewrite their paths.
   'icons/*.svg': (filenames) => [
-    'node ./scripts/optimizeStagedSvgs.mts',
     'node ./scripts/generateNextJSAliases.mts',
     `prettier --write ${filenames.join(' ')}`,
   ],

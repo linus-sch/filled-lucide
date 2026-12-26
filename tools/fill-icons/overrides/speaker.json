@@ -1,0 +1,12 @@
+{
+  "extra": [
+    "M7 14a5 5 0 1 0 10 0a5 5 0 1 0 -10 0z",
+    "M10 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z",
+    "M10.75 6a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0z"
+  ],
+  "layers": [
+    { "units": [0], "mode": "fill" },
+    { "units": [4, 6], "mode": "carve", "area": true },
+    { "units": [5], "mode": "fill", "area": true }
+  ]
+}

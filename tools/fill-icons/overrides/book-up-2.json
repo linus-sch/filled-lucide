@@ -1,1 +1,1 @@
-{"base":"book","move":[{"units":[0,3,4],"to":[12,8.8],"scale":0.8}],"layers":[{"units":[0,3,4],"mode":"cut"}]}
+{"base":"book","extra":["M9 6.75l3-3 3 3","M9 11.5l3-3 3 3","M12 8.5v5"],"layers":[{"units":[5,6,7],"mode":"cut"}]}

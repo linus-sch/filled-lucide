@@ -1,0 +1,5 @@
+{
+  "base": "star",
+  "extra": ["M12 0h12v24H12z"],
+  "layers": [{ "units": [1], "mode": "carve", "area": true }]
+}

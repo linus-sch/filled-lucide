@@ -1,0 +1,29 @@
+{
+  "off": false,
+  "slash": true,
+  "extra": [
+    "M4 10a8 8 0 1 0 16 0a8 8 0 1 0-16 0z",
+    "M9 10a3 3 0 1 0 6 0a3 3 0 1 0-6 0z"
+  ],
+  "layers": [
+    {
+      "units": [
+        7
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        8
+      ],
+      "mode": "carve"
+    },
+    {
+      "units": [
+        0,
+        5
+      ],
+      "mode": "stroke"
+    }
+  ]
+}

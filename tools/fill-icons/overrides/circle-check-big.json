@@ -1,1 +1,1 @@
-{"base":"circle","move":[{"units":[1],"to":[12,12],"scale":0.62}],"layers":[{"units":[1],"mode":"cut"}]}
+{"noClose":true,"base":"circle","layers":[{"units":[1],"mode":"cut"}]}

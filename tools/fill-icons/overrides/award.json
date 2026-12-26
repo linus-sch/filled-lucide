@@ -1,0 +1,39 @@
+{
+  "noClose": true,
+  "close": [
+    0
+  ],
+  "extra": [
+    "M7.75 8a4.25 4.25 0 1 0 8.5 0a4.25 4.25 0 1 0 -8.5 0z",
+    "M9.5 8a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0z"
+  ],
+  "layers": [
+    {
+      "units": [
+        0
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        1
+      ],
+      "mode": "fill",
+      "gap": 1.5
+    },
+    {
+      "units": [
+        2
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        3
+      ],
+      "mode": "fill",
+      "area": true
+    }
+  ]
+}

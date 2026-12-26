@@ -1,0 +1,9 @@
+{
+  "noClose": true,
+  "close": [{ "unit": 2, "via": [[11, 13]] }],
+  "extra": ["M21 3l-6.5 6.5"],
+  "layers": [
+    { "units": [2], "mode": "fill" },
+    { "units": [0, 3], "mode": "stroke" }
+  ]
+}

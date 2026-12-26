@@ -1,0 +1,28 @@
+{
+  "noClose": true,
+  "extra": [
+    "M8 6h8v16H8z",
+    "M8 6a4 4 0 0 1 8 0z",
+    "M4 12.61L20 7.01",
+    "M4 16.8L20 11.2",
+    "M4 20.99L20 15.39"
+  ],
+  "layers": [
+    {
+      "units": [6],
+      "mode": "fill"
+    },
+    {
+      "units": [8, 9, 10],
+      "mode": "cut"
+    },
+    {
+      "units": [7],
+      "mode": "fill"
+    },
+    {
+      "units": [0, 1],
+      "mode": "stroke"
+    }
+  ]
+}

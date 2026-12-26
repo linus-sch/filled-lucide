@@ -1,12 +1,15 @@
 {
   "extra": [
-    "M9 3H6.5A2.5 2.5 0 0 0 4 5.5V17a1 1 0 0 0 1 1h4Z",
-    "M9 3h8.5A2.5 2.5 0 0 1 20 5.5V20a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1Z"
+    "M6.5 2H7V18H5.5a1.5 1.5 0 0 1-1.5-1.5V4.5A2.5 2.5 0 0 1 6.5 2z",
+    "M10.5 2H17.5a2.5 2.5 0 0 1 2.5 2.5V20a2 2 0 0 1-2 2H10.5a2 2 0 0 1-2-2V4A2 2 0 0 1 10.5 2z",
+    "M8 16.25H21v1.5H8z",
+    "M2 7h3",
+    "M19 7h3"
   ],
+  "noClose": true,
   "layers": [
-    { "units": [3], "mode": "fill" },
-    { "units": [2], "mode": "stroke", "gap": true },
-    { "units": [4], "mode": "fill", "gap": true },
-    { "units": [0], "mode": "stroke" }
+    { "units": [3, 4], "mode": "fill", "area": true },
+    { "units": [5], "mode": "carve", "area": true },
+    { "units": [6, 7], "mode": "stroke" }
   ]
 }

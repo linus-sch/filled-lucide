@@ -1,8 +1,11 @@
 {
   "stems": false,
-  "noClose": true,
   "close": [
     0
+  ],
+  "noClose": true,
+  "extra": [
+    "M8 18h10"
   ],
   "layers": [
     {
@@ -11,6 +14,12 @@
         0
       ],
       "mode": "fill"
+    },
+    {
+      "units": [
+        6
+      ],
+      "mode": "cut"
     },
     {
       "units": [

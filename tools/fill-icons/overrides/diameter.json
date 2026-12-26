@@ -1,1 +1,29 @@
-{ "layers": [{ "units": [2, 3, 4], "mode": "stroke" }, { "units": [0, 1], "mode": "fill" }] }
+{
+  "noClose": true,
+  "extra": [
+    "M1 12a11 11 0 1 0 22 0a11 11 0 1 0 -22 0z"
+  ],
+  "layers": [
+    {
+      "units": [
+        5
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        3
+      ],
+      "mode": "cut"
+    },
+    {
+      "units": [
+        0,
+        1
+      ],
+      "mode": "fill",
+      "gap": 1.5
+    }
+  ]
+}

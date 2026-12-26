@@ -1,1 +1,23 @@
-{ "layers": [ { "units": [3], "mode": "fill" }, { "units": [2], "mode": "cut" }, { "units": [0, 1, 5, 6], "mode": "stroke" } ] }
+{
+  "extra": [
+    "M11.298 14.823L9.177 12.702L6.702 15.177L8.823 17.298z"
+  ],
+  "layers": [
+    {
+      "units": [3],
+      "mode": "fill"
+    },
+    {
+      "units": [2],
+      "mode": "cut"
+    },
+    {
+      "units": [7],
+      "mode": "carve"
+    },
+    {
+      "units": [0, 1, 5, 6],
+      "mode": "stroke"
+    }
+  ]
+}

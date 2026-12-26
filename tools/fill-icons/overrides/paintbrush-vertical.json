@@ -1,0 +1,10 @@
+{
+  "extra": [
+    "M4 10.25h16v1.5H4z"
+  ],
+  "layers": [
+    { "units": [2, 3], "mode": "fill" },
+    { "units": [0, 1], "mode": "cut" },
+    { "units": [4], "mode": "carve", "area": true }
+  ]
+}

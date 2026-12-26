@@ -1,0 +1,24 @@
+{
+  "noClose": true,
+  "extra": [
+    "M2 9v3a10 10 0 0 0 20 0V9a10 7 0 0 0-20 0z",
+    "M5 9a7 4 0 1 0 14 0a7 4 0 1 0 -14 0z",
+    "M12.5 9.5 20 2h2"
+  ],
+  "layers": [
+    {
+      "units": [4],
+      "mode": "fill"
+    },
+    {
+      "units": [5],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [6],
+      "mode": "stroke",
+      "gap": 1.25
+    }
+  ]
+}

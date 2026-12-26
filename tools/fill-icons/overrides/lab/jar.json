@@ -1,1 +1,29 @@
-{"close":[1],"layers":[{"units":[1],"mode":"fill"},{"units":[0],"mode":"stroke"}]}
+{
+  "close": [1],
+  "extra": [
+    "M0 0h24v6.25H0z",
+    "M4 2h16a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1h-16a1 1 0 0 1-1-1v-1a1 1 0 0 1 1-1z",
+    "M8 10.5h8a1 1 0 0 1 1 1v4.5a1 1 0 0 1-1 1h-8a1 1 0 0 1-1-1v-4.5a1 1 0 0 1 1-1z"
+  ],
+  "layers": [
+    {
+      "units": [1],
+      "mode": "fill"
+    },
+    {
+      "units": [5],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [6],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [7],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}
