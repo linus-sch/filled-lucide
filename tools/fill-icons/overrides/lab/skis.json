@@ -1,0 +1,29 @@
+{
+  "extra": [
+    "M17.25 0h1.5v24h-1.5z"
+  ],
+  "layers": [
+    {
+      "units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        6
+      ],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

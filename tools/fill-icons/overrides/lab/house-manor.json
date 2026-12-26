@@ -1,1 +1,23 @@
-{"close":[8],"extra":["M6 22V12.5l6-5.7 6 5.7V22"],"layers":[{"units":[0,1,2],"mode":"fill"},{"units":[9,7],"mode":"cut"},{"units":[8],"mode":"carve"}]}
+{
+  "extra": [
+    "M6 22V11.5L12 6l6 5.5V22z",
+    "M9 24V17a3 3 0 0 1 6 0V24z",
+    "M10.75 10.75a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0-2.5 0z"
+  ],
+  "layers": [
+    {
+      "units": [0, 1, 2],
+      "mode": "fill"
+    },
+    {
+      "units": [9],
+      "mode": "fill",
+      "gap": 1.5
+    },
+    {
+      "units": [10, 11],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

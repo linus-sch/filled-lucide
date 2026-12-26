@@ -1,0 +1,7 @@
+{
+  "close": [7],
+  "layers": [
+    { "units": [7], "mode": "fill" },
+    { "units": [0, 1, 2, 3, 4, 5, 6], "mode": "stroke" }
+  ]
+}

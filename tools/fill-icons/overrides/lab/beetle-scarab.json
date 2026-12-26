@@ -1,51 +1,30 @@
 {
   "noClose": true,
-  "close": [
-    2
+  "extra": [
+    "M8.2 4.75A4 4 0 0 1 15.8 4.75z",
+    "M5 3.8C3.2 5.2 2.1 7 2 9h5",
+    "M19 3.8C20.8 5.2 21.9 7 22 9h-5",
+    "M0 11h24",
+    "M8 2l1.7 1.7",
+    "M16 2l-1.7 1.7"
   ],
   "layers": [
     {
-      "units": [
-        0,
-        1
-      ],
-      "mode": "stroke"
-    },
-    {
-      "units": [
-        2
-      ],
+      "units": [3],
       "mode": "fill"
     },
     {
-      "units": [
-        5
-      ],
-      "mode": "stroke"
-    },
-    {
-      "units": [
-        3
-      ],
-      "mode": "fill",
-      "gap": true
-    },
-    {
-      "units": [
-        4,
-        8
-      ],
+      "units": [4, 11],
       "mode": "cut"
     },
     {
-      "units": [
-        6,
-        7
-      ],
+      "units": [8],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [12, 13, 9, 10, 6, 7],
       "mode": "stroke"
     }
-  ],
-  "extra": [
-    "M5.4 11h13.2"
   ]
 }

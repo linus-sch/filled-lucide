@@ -1,9 +1,13 @@
 {
+  "noClose": true,
   "close": [4],
+  "extra": [
+    "M3 2v.5c0 1.25 2.5 1.25 2.5 2.75S3 6.5 3 8s1.75 1.5 1.75 3v2"
+  ],
   "layers": [
     { "units": [4], "mode": "fill" },
-    { "units": [3], "mode": "fill", "gap": true },
+    { "units": [3], "mode": "fill", "gap": 1.5 },
     { "units": [1, 2], "mode": "cut" },
-    { "units": [0], "mode": "stroke" }
+    { "units": [5], "mode": "stroke" }
   ]
 }

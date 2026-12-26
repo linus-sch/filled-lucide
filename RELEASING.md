@@ -131,7 +131,9 @@ pnpm fill && pnpm fill:lab
 ### Filled-only fixes
 
 Icon fixes normally ship with the next upstream sync, which keeps version
-numbers identical to Lucide's. If a fix can't wait, publish a prerelease of the
+numbers identical to Lucide's. A finished redraw of the set can go out to everyone
+as the next patch (`1.52.2`) by pushing its tag, as long as Lucide hasn't used that
+number. If a single fix can't wait, publish a prerelease of the
 next patch under the `next` dist-tag. It sorts above the current version and
 below upstream's next one, and installs only on request
 (`pnpm add @filled-lucide/react@next`):

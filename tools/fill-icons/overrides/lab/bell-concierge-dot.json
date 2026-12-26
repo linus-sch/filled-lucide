@@ -1,0 +1,34 @@
+{
+  "noClose": true,
+  "extra": [
+    "M20 16a8 8 0 1 0-16 0z",
+    "M0 16h24",
+    "M12 4v4",
+    "M15.5 7.75a3.75 3.75 0 1 0 7.5 0a3.75 3.75 0 1 0-7.5 0z"
+  ],
+  "layers": [
+    {
+      "units": [4, 1],
+      "mode": "fill"
+    },
+    {
+      "units": [5],
+      "mode": "cut"
+    },
+    {
+      "units": [3, 6],
+      "mode": "stroke"
+    },
+    {
+      "units": [7],
+      "mode": "carve",
+      "area": true,
+      "grow": 1.25
+    },
+    {
+      "units": [7],
+      "mode": "fill",
+      "area": true
+    }
+  ]
+}

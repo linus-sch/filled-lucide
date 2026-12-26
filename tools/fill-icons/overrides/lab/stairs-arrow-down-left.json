@@ -1,0 +1,33 @@
+{
+  "noClose": true,
+  "close": [
+    {
+      "unit": 2,
+      "via": [
+        [
+          22,
+          21
+        ],
+        [
+          2,
+          21
+        ]
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "units": [
+        2
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        0,
+        1
+      ],
+      "mode": "stroke"
+    }
+  ]
+}

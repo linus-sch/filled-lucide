@@ -1,23 +1,9 @@
 {
   "base": "folder",
   "move": [
-    {
-      "units": [
-        1
-      ],
-      "to": [
-        12,
-        13
-      ],
-      "scale": 0.85
-    }
+    { "units": [1], "to": [12,13], "scale": 0.85 }
   ],
   "layers": [
-    {
-      "units": [
-        1
-      ],
-      "mode": "carve"
-    }
+    { "units": [1], "mode": "carve" }
   ]
 }

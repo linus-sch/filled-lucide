@@ -1,9 +1,12 @@
 {
   "close": [1],
-  "extra": ["M17 10h-1a3.6 3.6 0 0 1 0-7.2", "M20 6a4 4 0 1 1-8 0 4 4 0 1 1 8 0z"],
+  "extra": [
+    "M17 12h-1a3.5 3.5 0 0 1 0-7h.5a2.5 2.5 0 0 1 2.5 2.5v1h-2",
+    "M20 6a4 4 0 1 1-8 0 4 4 0 1 1 8 0z"
+  ],
   "layers": [
-    { "units": [1, 0], "mode": "fill" },
-    { "units": [5], "mode": "carve" },
+    { "units": [1, 6], "mode": "fill" },
+    { "units": [5], "mode": "cut" },
     { "units": [3], "mode": "stroke" },
     { "units": [2], "mode": "fill" }
   ]

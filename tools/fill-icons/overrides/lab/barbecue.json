@@ -1,9 +1,29 @@
 {
   "noClose": true,
+  "extra": [
+    "M6 20a1 1 0 1 0 2 0a1 1 0 1 0-2 0z"
+  ],
   "layers": [
-    {"units": [0, 1, 2], "mode": "stroke"},
-    {"units": [3], "mode": "fill"},
-    {"units": [4, 6, 7], "mode": "stroke"},
-    {"units": [5], "mode": "fill"}
+    {
+      "units": [0, 1, 2],
+      "mode": "stroke"
+    },
+    {
+      "units": [3],
+      "mode": "fill"
+    },
+    {
+      "units": [4, 6, 7],
+      "mode": "stroke"
+    },
+    {
+      "units": [5],
+      "mode": "fill"
+    },
+    {
+      "units": [8],
+      "mode": "carve",
+      "area": true
+    }
   ]
 }

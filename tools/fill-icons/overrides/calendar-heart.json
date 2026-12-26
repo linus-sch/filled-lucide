@@ -1,1 +1,9 @@
-{"base":"calendar","move":[{"units":[1],"to":[12,15.2],"scale":0.8}],"layers":[{"units":[1],"mode":"carve"}]}
+{
+  "base": "calendar",
+  "move": [
+    {"units":[1],"to":[12,15.25],"scale":1.25}
+  ],
+  "layers": [
+    {"units":[1],"mode":"carve","area":true}
+  ]
+}

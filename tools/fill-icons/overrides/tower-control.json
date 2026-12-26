@@ -1,8 +1,24 @@
 {
-  "extra": ["M9.3 8.1l.4 2.8", "M14.7 8.1l-.4 2.8"],
+  "noClose": true,
+  "extra": [
+    "M5.75 7.75H8l.45 2.85H6.55z",
+    "M10.4 7.75h3.2l-.45 2.85h-2.3z",
+    "M18.25 7.75H16l-.45 2.85h1.9z"
+  ],
   "layers": [
-    { "units": [0], "mode": "fill" },
-    { "units": [7, 8], "mode": "carve" },
-    { "units": [1, 2, 5, 6], "mode": "stroke" }
+    {
+      "units": [0],
+      "mode": "fill"
+    },
+    {
+      "units": [7, 8, 9],
+      "mode": "carve",
+      "area": true,
+      "grow": 0.4
+    },
+    {
+      "units": [1, 2, 5, 6],
+      "mode": "stroke"
+    }
   ]
 }

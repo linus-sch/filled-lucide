@@ -1,1 +1,30 @@
-{ "layers": [{ "units": [0], "mode": "fill" }, { "units": [1], "mode": "fill", "gap": true }] }
+{
+  "extra": [
+    "M15.937 8.063A7 7 0 0 1 8.063 15.937A7 7 0 0 1 15.937 8.063z"
+  ],
+  "layers": [
+    {
+      "units": [
+        0,
+        1
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        2
+      ],
+      "mode": "carve",
+      "area": true,
+      "grow": 2.5
+    },
+    {
+      "units": [
+        2
+      ],
+      "mode": "fill",
+      "area": true,
+      "grow": 1
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "base": "weight",
+  "layers": [
+    { "units": [1], "mode": "cut" }
+  ]
+}

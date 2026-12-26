@@ -1,0 +1,12 @@
+{
+  "extra": [
+    "M1 9A4 4 0 0 1 5 5L19 5A4 4 0 0 1 23 9L23 15A4 4 0 0 1 19 19L5 19A4 4 0 0 1 1 15Z",
+    "M5.75 3h1.5v18h-1.5z",
+    "M16.75 3h1.5v18h-1.5z"
+  ],
+  "layers": [
+    { "units": [7], "mode": "fill", "area": true },
+    { "units": [8, 9], "mode": "carve", "area": true },
+    { "units": [0, 1, 2, 3], "mode": "cut" }
+  ]
+}

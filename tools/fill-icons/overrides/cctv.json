@@ -1,0 +1,34 @@
+{
+  "noClose": true,
+  "close": [
+    0
+  ],
+  "layers": [
+    {
+      "units": [
+        0
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        1
+      ],
+      "mode": "fill",
+      "gap": 1.25
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "cut"
+    },
+    {
+      "units": [
+        2,
+        3
+      ],
+      "mode": "stroke"
+    }
+  ]
+}

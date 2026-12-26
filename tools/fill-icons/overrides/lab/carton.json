@@ -1,0 +1,16 @@
+{
+  "extra": [
+    "M13 24V10l3-4.25h3",
+    "M2 10h11"
+  ],
+  "layers": [
+    {
+      "units": [0],
+      "mode": "fill"
+    },
+    {
+      "units": [3, 4],
+      "mode": "cut"
+    }
+  ]
+}

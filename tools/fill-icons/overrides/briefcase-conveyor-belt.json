@@ -1,1 +1,13 @@
-{"extra":["M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"],"layers":[{"units":[6],"mode":"fill"},{"units":[7,0,1,2,3,4],"mode":"stroke"}]}
+{
+  "extra": [
+    "M5 6h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z",
+    "M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2",
+    "M5.5 4H7v14H5.5z",
+    "M17 4h1.5v14H17z"
+  ],
+  "layers": [
+    { "units": [7], "mode": "fill" },
+    { "units": [9, 10], "mode": "carve", "area": true },
+    { "units": [8, 0, 1, 2, 3, 4], "mode": "stroke" }
+  ]
+}

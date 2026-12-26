@@ -1,0 +1,7 @@
+{
+  "extra": ["M18.7 2.2 13.4 7.7H16.4L15.3 11.8 20.6 6.3H17.6z"],
+  "layers": [
+    { "units": [0, 1, 2, 3], "mode": "fill" },
+    { "units": [5], "mode": "fill", "area": true, "grow": 0.6 }
+  ]
+}

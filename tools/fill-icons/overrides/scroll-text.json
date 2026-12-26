@@ -1,0 +1,12 @@
+{
+  "base": "scroll",
+  "layers": [
+    {
+      "units": [
+        0,
+        1
+      ],
+      "mode": "cut"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "noClose": true,
+  "extra": [
+    "M4 11h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z",
+    "M9 6h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"
+  ],
+  "layers": [
+    {
+      "units": [
+        3
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "carve",
+      "area": true,
+      "grow": 1.5
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        2
+      ],
+      "mode": "fill",
+      "gap": 1.5
+    }
+  ]
+}

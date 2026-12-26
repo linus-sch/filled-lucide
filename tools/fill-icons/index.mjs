@@ -57,7 +57,6 @@ async function runWorker(files, { src, out }) {
   const { makeRenderer } = await import('./lib/render.mjs');
   useLabOverrides(basename(src) === 'lab');
   const render = makeRenderer(src);
-  const { optimize } = await import('svgo');
   await initGeom();
 
   const results = [];
@@ -67,22 +66,9 @@ async function runWorker(files, { src, out }) {
       const region = render(name);
       const d = regionToPathData(region);
       if (!d) throw new Error('empty result');
-      // SVGO's relative-command packing takes about a third off the path data
-      // at a deviation far below one device pixel. Only the `d` is kept — the
-      // file itself stays in Lucide's own layout so `pnpm lint:icons` passes.
-      const optimized = optimize(SVG_TEMPLATE(d), {
-        floatPrecision: 3,
-        plugins: [
-          {
-            name: 'preset-default',
-            params: { overrides: { removeViewBox: false, convertPathData: { floatPrecision: 3 } } },
-          },
-        ],
-      }).data;
-      const packed = optimized.match(/<path d="([^"]*)"/)?.[1] ?? d;
-      const output = SVG_TEMPLATE(packed);
+      const output = SVG_TEMPLATE(d);
       await writeFile(join(out, file), output, 'utf8');
-      results.push({ name, ok: true, bytes: packed.length, area: area(region) });
+      results.push({ name, ok: true, bytes: d.length, area: area(region) });
     } catch (error) {
       results.push({ name, ok: false, error: String(error?.message ?? error) });
     }

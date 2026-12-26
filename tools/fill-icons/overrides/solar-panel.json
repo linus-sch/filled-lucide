@@ -1,9 +1,44 @@
 {
-  "extra": ["M2 18H22", "M21 22l-1.4-3.6", "M15.14 12.5 8.86 23.5"],
+  "noClose": true,
+  "extra": [
+    "M0 17.25h24v1.5H0z",
+    "M20 16.5l1.9 5.5",
+    "M12 13h8a2 2 0 0 1 1.73 3.01L21.02 17.25H12z",
+    "M15.4 11.5h1.75L9.1 24.5H7.35z",
+    "M3 2h4a4 4 0 0 1-4 4z"
+  ],
   "layers": [
-    { "units": [4], "mode": "fill" },
-    { "units": [7, 9], "mode": "cut" },
-    { "units": [8], "mode": "stroke" },
-    { "units": [0, 3, 5, 6], "mode": "stroke" }
+    {
+      "units": [4],
+      "mode": "fill"
+    },
+    {
+      "units": [7],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [8],
+      "mode": "stroke",
+      "gap": 1.25
+    },
+    {
+      "units": [9],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [10],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [11],
+      "mode": "fill"
+    },
+    {
+      "units": [0, 3, 6],
+      "mode": "stroke"
+    }
   ]
 }

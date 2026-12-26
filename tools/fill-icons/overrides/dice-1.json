@@ -1,0 +1,9 @@
+{
+  "extra": [
+    "M10.5 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+  ],
+  "layers": [
+    { "units": [0], "mode": "fill" },
+    { "units": [2], "mode": "carve", "area": true }
+  ]
+}

@@ -1,8 +1,45 @@
 {
+  "noClose": true,
+  "extra": [
+    "M7.4 13.75 13.1 22.25H1.75z",
+    "M10.4 13.75H17L22.1 22.25H16.1z",
+    "M7 18.5 9.4 24H4.6z",
+    "M16.5 1.75 19.75 6h-6.5z",
+    "M16.5 5 20.5 10.75h-8z",
+    "M16.5 11v2.5"
+  ],
   "layers": [
-    { "units": [4], "mode": "fill" },
-    { "units": [5, 6], "mode": "cut" },
-    { "units": [1, 2, 3], "mode": "stroke" },
-    { "units": [0], "mode": "fill" }
+    {
+      "units": [7],
+      "mode": "fill",
+      "area": true,
+      "grow": 0.75
+    },
+    {
+      "units": [8],
+      "mode": "fill",
+      "area": true,
+      "grow": 0.75
+    },
+    {
+      "units": [9],
+      "mode": "carve",
+      "area": true,
+      "grow": 0.35
+    },
+    {
+      "units": [10, 11],
+      "mode": "fill",
+      "area": true,
+      "grow": 0.75
+    },
+    {
+      "units": [12],
+      "mode": "stroke"
+    },
+    {
+      "units": [0],
+      "mode": "fill"
+    }
   ]
 }

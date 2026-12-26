@@ -1,26 +1,36 @@
-// Turn boolean-op output (dense polygons) back into compact cubic Bezier path
-// data.
+// Turn boolean-op output (dense polygons) back into the lines, circular arcs
+// and Bezier curves it was made of.
 //
-// Clipper emits long edges verbatim and flattens arcs into short chords, so
-// edge length alone separates the two: long edges become `L` commands, runs of
-// short chords are fitted with Schneider's algorithm. Keeping them apart
-// matters — fitting a straight edge that has no interior sample points lets the
-// curve bow away unchecked.
-import fitCurve from 'fit-curve';
+// Lucide is drawn with straight lines and circular arcs, and offsetting those
+// by the stroke radius gives straight lines and circular arcs again. So the
+// polygon is not smoothed: the primitives themselves are recovered. A shortest
+// path over the contour's vertices picks the fewest lines and arcs that stay
+// within tolerance of every vertex and edge, and only where the source really
+// was a free curve are several arcs merged into one cubic. A circle comes out
+// as two arcs, a rounded square as four lines and four arcs.
 import { fromClipper } from './geom.mjs';
+import { packContours } from './pack.mjs';
 
-/** Edges longer than this are straight lines, not arc chords. */
-const STRAIGHT_EDGE = 0.3;
-/** A direction change this sharp is a hard corner, not curvature. */
-const CORNER_ANGLE = (30 * Math.PI) / 180;
-const CORNER_WINDOW = 0.1; // arclength used to measure a turn
-const FIT_ERROR = 0.006 ** 2; // fit-curve takes a squared distance tolerance
-const CURVE_TOLERANCE = 0.0012;
-const LINE_TOLERANCE = 0.0025;
+/** Largest distance, in viewBox units, between the polygon and the path. */
+const TOLERANCE = 0.0045;
+const LINE_TOLERANCE = 0.0035;
+/** Free curves may stray a little further than the exact primitives. */
+const CUBIC_TOLERANCE = 0.007;
+/** Two neighbouring edges meeting sharper than this are never one curve. */
+const CORNER_ANGLE = (22 * Math.PI) / 180;
+/** Weight of each command: roughly how much path data it takes. */
+const COST = { line: 1, arc: 1.7, cubic: 2.3 };
+/** Among equally short answers, prefer the more accurate one. */
+const ERROR_WEIGHT = 0.35;
+/** An arc flatter than this radius is a straight line in practice. */
+const MAX_RADIUS = 160;
+/** Distance within which a coordinate is taken to lie on Lucide's half grid. */
+const SNAP = 0.0025;
 
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+const cross = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
 
-function dedupe(pts, eps = 0.0005) {
+function dedupe(pts, eps = 0.0008) {
   const out = [];
   for (const p of pts) {
     if (!out.length || dist(out[out.length - 1], p) > eps) out.push(p);
@@ -29,135 +39,378 @@ function dedupe(pts, eps = 0.0005) {
   return out;
 }
 
-/** Ramer-Douglas-Peucker on an open run. */
-function rdp(pts, tolerance) {
-  if (pts.length < 3) return pts;
-  const [ax, ay] = pts[0];
-  const [bx, by] = pts[pts.length - 1];
-  const dx = bx - ax;
-  const dy = by - ay;
-  const len2 = dx * dx + dy * dy;
-  let index = -1;
-  let maxDist = 0;
-  for (let i = 1; i < pts.length - 1; i += 1) {
-    const [px, py] = pts[i];
-    let t = len2 === 0 ? 0 : ((px - ax) * dx + (py - ay) * dy) / len2;
-    t = Math.max(0, Math.min(1, t));
-    const d = Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
-    if (d > maxDist) {
-      maxDist = d;
-      index = i;
-    }
-  }
-  if (maxDist <= tolerance) return [pts[0], pts[pts.length - 1]];
-  return [
-    ...rdp(pts.slice(0, index + 1), tolerance).slice(0, -1),
-    ...rdp(pts.slice(index), tolerance),
-  ];
-}
-
-/** True where the contour turns too sharply to be curvature. */
-function cornerFlags(pts) {
-  const n = pts.length;
-  const flags = new Array(n).fill(false);
-  const reach = (i, step) => {
-    let acc = 0;
-    let p = pts[i];
-    for (let k = 1; k < n; k += 1) {
-      p = pts[(i + step * k + n * n) % n];
-      acc = dist(pts[i], p);
-      if (acc >= CORNER_WINDOW) break;
-    }
-    return p;
-  };
-  for (let i = 0; i < n; i += 1) {
-    const prev = reach(i, -1);
-    const next = reach(i, 1);
-    const b = [pts[i][0] - prev[0], pts[i][1] - prev[1]];
-    const f = [next[0] - pts[i][0], next[1] - pts[i][1]];
-    const lb = Math.hypot(b[0], b[1]);
-    const lf = Math.hypot(f[0], f[1]);
-    if (lb < 1e-9 || lf < 1e-9) continue;
-    const cos = Math.max(-1, Math.min(1, (b[0] * f[0] + b[1] * f[1]) / (lb * lf)));
-    if (Math.acos(cos) > CORNER_ANGLE) flags[i] = true;
-  }
-  return flags;
-}
-
-const fmt = (v) => {
-  const s = v
-    .toFixed(3)
-    .replace(/(\.\d*?)0+$/, '$1')
-    .replace(/\.$/, '');
-  return s === '-0' ? '0' : s;
+const turnAt = (a, b, c) => {
+  const t = Math.atan2(c[1] - b[1], c[0] - b[0]) - Math.atan2(b[1] - a[1], b[0] - a[0]);
+  return Math.atan2(Math.sin(t), Math.cos(t));
 };
 
-const lineTo = (p) => `L${fmt(p[0])} ${fmt(p[1])}`;
-
-function curveTo(run, out) {
-  const simple = rdp(run, CURVE_TOLERANCE);
-  if (simple.length === 2) {
-    out.push(lineTo(simple[1]));
-    return;
+/** The best circle through both ends of `pts`, or null if it strays too far. */
+function fitArc(pts, i, j, tolerance = TOLERANCE) {
+  const a = pts[i];
+  const b = pts[j];
+  const chord = dist(a, b);
+  if (chord < 1e-4 || j - i < 2) return null;
+  const h = chord / 2;
+  const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const ux = (b[0] - a[0]) / chord;
+  const uy = (b[1] - a[1]) / chord;
+  let num = 0;
+  let den = 0;
+  for (let k = i + 1; k < j; k += 1) {
+    const dx = pts[k][0] - m[0];
+    const dy = pts[k][1] - m[1];
+    const u = dx * ux + dy * uy;
+    const v = -dx * uy + dy * ux;
+    num += v * (u * u + v * v - h * h);
+    den += 2 * v * v;
   }
-  for (const c of fitCurve(simple, FIT_ERROR)) {
-    out.push(
-      `C${fmt(c[1][0])} ${fmt(c[1][1])} ${fmt(c[2][0])} ${fmt(c[2][1])} ${fmt(c[3][0])} ${fmt(c[3][1])}`,
+  if (den < 1e-12) return null;
+  const t = num / den;
+  const c = [m[0] - t * uy, m[1] + t * ux];
+  const r = Math.hypot(h, t);
+  if (r > MAX_RADIUS) return null;
+  let error = 0;
+  let sweep = 0;
+  let sign = 0;
+  for (let k = i; k < j; k += 1) {
+    const p = pts[k];
+    const q = pts[k + 1];
+    const mid = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
+    // The chord's midpoint sits inside the arc by its sagitta; allow for that
+    // much, so a long straight edge is never taken for part of a curve.
+    error = Math.max(error, Math.abs(dist(p, c) - r), Math.abs(dist(mid, c) - r) - 0.0012);
+    if (error > tolerance) return null;
+    const step = Math.atan2(
+      cross(c, p, q),
+      (p[0] - c[0]) * (q[0] - c[0]) + (p[1] - c[1]) * (q[1] - c[1]),
     );
+    if (Math.abs(step) > 1e-5) {
+      if (sign && Math.sign(step) !== sign) return null;
+      sign = Math.sign(step);
+    }
+    sweep += step;
   }
+  if (Math.abs(sweep) > 1.75 * Math.PI) return null;
+  return {
+    type: 'arc',
+    r,
+    center: c,
+    large: Math.abs(sweep) > Math.PI,
+    positive: sweep > 0,
+    error,
+    end: b,
+  };
 }
 
-function contourToPath(raw) {
-  const pts = dedupe(raw);
-  const n = pts.length;
-  if (n < 3) return '';
-
-  // edgeStraight[i] describes the edge pts[i] -> pts[i+1].
-  const edgeStraight = pts.map((p, i) => dist(p, pts[(i + 1) % n]) > STRAIGHT_EDGE);
-  const corner = cornerFlags(pts);
-
-  const splits = [];
-  for (let i = 0; i < n; i += 1) {
-    if (corner[i] || edgeStraight[i] !== edgeStraight[(i - 1 + n) % n]) splits.push(i);
+function fitLine(pts, i, j) {
+  const a = pts[i];
+  const b = pts[j];
+  const l = dist(a, b);
+  if (l < 1e-6) return null;
+  let error = 0;
+  for (let k = i + 1; k < j; k += 1) {
+    error = Math.max(error, Math.abs(cross(a, b, pts[k])) / l);
+    if (error > LINE_TOLERANCE) return null;
   }
+  return { type: 'line', error, end: b };
+}
 
-  const out = [];
-  if (!splits.length) {
-    // Fully smooth loop (a circle, a blob): fit it in one go.
-    const loop = rdp([...pts, pts[0]], CURVE_TOLERANCE);
-    out.push(`M${fmt(loop[0][0])} ${fmt(loop[0][1])}`);
-    curveTo(loop, out);
-    out.push('Z');
-    return out.join('');
+/** One-sided tangent of the run at `at`, looking towards `step`. */
+function tangent(pts, at, limit, step) {
+  let near = at + step;
+  while (near !== limit && dist(pts[at], pts[near]) < 0.06) near += step;
+  let far = near;
+  while (far !== limit && dist(pts[at], pts[far]) < 0.16) far += step;
+  const p = pts[at];
+  const q = pts[near];
+  let d = [q[0] - p[0], q[1] - p[1]];
+  if (far !== near) {
+    // Tangent at p of the parabola through p, q and s.
+    const s = pts[far];
+    const t1 = dist(p, q);
+    const t2 = t1 + dist(q, s);
+    d = [0, 1].map((k) => ((q[k] - p[k]) * t2) / t1 - ((s[k] - p[k]) * t1) / t2);
   }
+  const l = Math.hypot(d[0], d[1]) || 1;
+  return [d[0] / l, d[1] / l];
+}
 
-  out.push(`M${fmt(pts[splits[0]][0])} ${fmt(pts[splits[0]][1])}`);
-  for (let s = 0; s < splits.length; s += 1) {
-    const from = splits[s];
-    const to = splits[(s + 1) % splits.length];
-    const run = [pts[from]];
-    let i = from;
-    do {
-      i = (i + 1) % n;
-      run.push(pts[i]);
-    } while (i !== to);
+const bezier = (c, t) => {
+  const u = 1 - t;
+  return [0, 1].map(
+    (k) =>
+      u * u * u * c[0][k] + 3 * u * u * t * c[1][k] + 3 * u * t * t * c[2][k] + t * t * t * c[3][k],
+  );
+};
 
-    if (edgeStraight[from]) {
-      for (const p of rdp(run, LINE_TOLERANCE).slice(1)) out.push(lineTo(p));
-    } else {
-      curveTo(run, out);
+/** Schneider's single-cubic fit with Newton reparameterisation. */
+function fitCubic(pts, i, j) {
+  if (j - i < 3) return null;
+  const run = pts.slice(i, j + 1);
+  const n = run.length - 1;
+  const t1 = tangent(pts, i, j, 1);
+  const t2 = tangent(pts, j, i, -1);
+  const u = [0];
+  for (let k = 1; k <= n; k += 1) u.push(u[k - 1] + dist(run[k - 1], run[k]));
+  const total = u[n];
+  for (let k = 0; k <= n; k += 1) u[k] /= total;
+  const a = run[0];
+  const b = run[n];
+  let best = null;
+  for (let pass = 0; pass < 12; pass += 1) {
+    let c00 = 0;
+    let c01 = 0;
+    let c11 = 0;
+    let x0 = 0;
+    let x1 = 0;
+    for (let k = 0; k <= n; k += 1) {
+      const t = u[k];
+      const s = 1 - t;
+      const b1 = 3 * s * s * t;
+      const b2 = 3 * s * t * t;
+      const p = s * s * s + b1;
+      const q = t * t * t + b2;
+      const rx = run[k][0] - a[0] * p - b[0] * q;
+      const ry = run[k][1] - a[1] * p - b[1] * q;
+      c00 += b1 * b1;
+      c01 += b1 * b2 * (t1[0] * t2[0] + t1[1] * t2[1]);
+      c11 += b2 * b2;
+      x0 += b1 * (rx * t1[0] + ry * t1[1]);
+      x1 += b2 * (rx * t2[0] + ry * t2[1]);
+    }
+    const det = c00 * c11 - c01 * c01;
+    if (Math.abs(det) < 1e-12) break;
+    const al = (x0 * c11 - x1 * c01) / det;
+    const ar = (c00 * x1 - c01 * x0) / det;
+    if (al < 0.02 * total || ar < 0.02 * total || al > 2 * total || ar > 2 * total) break;
+    const c = [
+      a,
+      [a[0] + t1[0] * al, a[1] + t1[1] * al],
+      [b[0] + t2[0] * ar, b[1] + t2[1] * ar],
+      b,
+    ];
+    let error = 0;
+    for (let k = 0; k <= n; k += 1) error = Math.max(error, dist(bezier(c, u[k]), run[k]));
+    if (!best || error < best.error) best = { type: 'cubic', c, error, end: b };
+    if (error > 0.4) break;
+    for (let k = 1; k < n; k += 1) {
+      const t = u[k];
+      const s = 1 - t;
+      const p = bezier(c, t);
+      const d1 = [0, 1].map(
+        (m) =>
+          3 * s * s * (c[1][m] - c[0][m]) +
+          6 * s * t * (c[2][m] - c[1][m]) +
+          3 * t * t * (c[3][m] - c[2][m]),
+      );
+      const d2 = [0, 1].map(
+        (m) =>
+          6 * s * (c[2][m] - 2 * c[1][m] + c[0][m]) + 6 * t * (c[3][m] - 2 * c[2][m] + c[1][m]),
+      );
+      const e = [p[0] - run[k][0], p[1] - run[k][1]];
+      const f = e[0] * d1[0] + e[1] * d1[1];
+      const g = d1[0] ** 2 + d1[1] ** 2 + e[0] * d2[0] + e[1] * d2[1];
+      if (Math.abs(g) > 1e-9) u[k] = Math.max(0, Math.min(1, t - f / g));
     }
   }
-  out.push('Z');
-  return out.join('');
+  return best && best.error <= CUBIC_TOLERANCE ? best : null;
+}
+
+const cost = (s) => COST[s.type] + (ERROR_WEIGHT * s.error) / TOLERANCE;
+
+/** Cheapest chain of segments from `nodes[0]` to its last entry. */
+function shortestChain(count, segmentsFrom) {
+  const best = new Array(count).fill(Infinity);
+  const prev = new Array(count).fill(null);
+  best[0] = 0;
+  for (let i = 0; i < count - 1; i += 1) {
+    if (best[i] === Infinity) continue;
+    for (const [j, seg] of segmentsFrom(i)) {
+      const total = best[i] + cost(seg);
+      if (total < best[j] - 1e-9) {
+        best[j] = total;
+        prev[j] = { from: i, seg };
+      }
+    }
+  }
+  const chain = [];
+  for (let at = count - 1; at > 0; at = prev[at].from)
+    chain.unshift({ ...prev[at].seg, from: prev[at].from, to: at });
+  return chain;
+}
+
+/** The whole loop as one circle, if it is one. */
+function fitCircle(pts) {
+  if (pts.length < 12) return null;
+  const xs = pts.map((p) => p[0]);
+  const ys = pts.map((p) => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  if (Math.abs(x1 - x0 - (y1 - y0)) > 3 * TOLERANCE) return null;
+  const c = [(x0 + x1) / 2, (y0 + y1) / 2];
+  const r = (x1 - x0 + y1 - y0) / 4;
+  return pts.every((p) => Math.abs(dist(p, c) - r) <= TOLERANCE * 1.3) ? { c, r } : null;
+}
+
+const snap = (v) => {
+  const s = Math.round(v * 2) / 2;
+  return Math.abs(v - s) < SNAP ? s : v;
+};
+const snapPoint = (p) => [snap(p[0]), snap(p[1])];
+
+/** Rotate the loop so it starts at its most definite corner or line end. */
+function rotateToStart(pts) {
+  const n = pts.length;
+  let start = 0;
+  let score = -1;
+  for (let i = 0; i < n; i += 1) {
+    const before = pts[(i - 1 + n) % n];
+    const after = pts[(i + 1) % n];
+    const turn = Math.abs(turnAt(before, pts[i], after));
+    const edges = Math.min(1, Math.max(dist(before, pts[i]), dist(pts[i], after)));
+    const s = turn > CORNER_ANGLE ? 2 + turn : edges;
+    if (s > score + 1e-9) {
+      score = s;
+      start = i;
+    }
+  }
+  return [...pts.slice(start), ...pts.slice(0, start)];
+}
+
+/**
+ * An arc segment with what the packer needs: its middle, taken from the fitted
+ * centre because near a half circle the radius alone barely pins it down, and
+ * its two halves.
+ */
+function arcSegment(from, { r, center, large, positive, end }) {
+  const middleOf = (a, b) => {
+    const l = dist(a, b);
+    const side = positive ? 1 : -1;
+    return [center[0] + ((b[1] - a[1]) / l) * side * r, center[1] - ((b[0] - a[0]) / l) * side * r];
+  };
+  const middle = middleOf(from, end);
+  const half = (a, b) => ({
+    type: 'arc',
+    r,
+    large: false,
+    positive,
+    half: true,
+    end: b,
+    middle: middleOf(a, b),
+  });
+  return {
+    type: 'arc',
+    r,
+    large,
+    positive,
+    end: snapPoint(end),
+    middle,
+    split: () => [half(from, middle), { ...half(middle, end), end: snapPoint(end) }],
+  };
+}
+
+/**
+ * Where a line runs smoothly into an arc, polygon cleanup may have dropped the
+ * vertex at the exact point of contact and left the next one along. That point
+ * is the foot of the perpendicular from the arc's centre onto the line.
+ */
+function touchPoint(before, after, joints, k, count) {
+  const [line, arc] = before.type === 'line' ? [before, after] : [after, before];
+  if (line.type !== 'line' || arc.type !== 'arc') return null;
+  const here = joints[k];
+  const other = line === before ? joints[(k - 1 + count) % count] : joints[(k + 1) % count];
+  const l = dist(here, other);
+  if (l < 0.05) return null;
+  const u = [(here[0] - other[0]) / l, (here[1] - other[1]) / l];
+  const along = (arc.center[0] - other[0]) * u[0] + (arc.center[1] - other[1]) * u[1];
+  const foot = [other[0] + u[0] * along, other[1] + u[1] * along];
+  if (along <= 0.01 || Math.abs(dist(foot, arc.center) - arc.r) > 0.004) return null;
+  return dist(foot, here) < 0.15 * Math.min(1, arc.r) + 0.02 ? foot : null;
+}
+
+/** One closed contour as `{ start, segments }`. */
+function traceContour(raw) {
+  let pts = dedupe(raw);
+  if (pts.length < 3) return null;
+
+  const circle = fitCircle(pts);
+  if (circle) {
+    const quarter = (v) =>
+      Math.abs(v - Math.round(v * 4) / 4) < 0.005 ? Math.round(v * 4) / 4 : v;
+    const [cx, cy] = circle.c.map(quarter);
+    const r = quarter(circle.r);
+    const positive = turnAt(pts[0], pts[1], pts[2]) > 0;
+    const side = positive ? 1 : -1;
+    const half = (x, y) => ({
+      type: 'arc',
+      r,
+      large: true,
+      positive,
+      half: true,
+      end: [x, cy],
+      middle: [cx, y],
+    });
+    return {
+      start: [cx - r, cy],
+      segments: [half(cx + r, cy - side * r), half(cx - r, cy + side * r)],
+    };
+  }
+
+  pts = rotateToStart(pts);
+  const n = pts.length;
+  pts.push(pts[0]);
+
+  // Lines and arcs over every vertex.
+  const chain = shortestChain(n + 1, function* segments(i) {
+    let misses = 0;
+    let lines = true;
+    for (let j = i + 1; j <= n; j += 1) {
+      const line = lines ? fitLine(pts, i, j) : null;
+      if (!line) lines = false;
+      if (line) yield [j, line];
+      const arc = fitArc(pts, i, j);
+      if (arc) yield [j, arc];
+      misses = line || arc ? 0 : misses + 1;
+      if (misses > 6) break;
+    }
+  });
+
+  // Free curves: replace runs of arcs by one cubic where that is shorter.
+  const at = [0, ...chain.map((s) => s.to)];
+  const smooth = (k) =>
+    k > 0 &&
+    k < at.length - 1 &&
+    Math.abs(turnAt(pts[at[k] - 1], pts[at[k]], pts[at[k] + 1])) < CORNER_ANGLE;
+  const merged = shortestChain(at.length, function* spans(i) {
+    yield [i + 1, chain[i]];
+    if (chain[i].type === 'line' && dist(pts[at[i]], pts[at[i + 1]]) > 0.4) return;
+    for (let j = i + 2; j < at.length; j += 1) {
+      if (!smooth(j - 1)) break;
+      if (chain[j - 1].type === 'line' && dist(pts[at[j - 1]], pts[at[j]]) > 0.4) break;
+      const cubic = fitCubic(pts, at[i], at[j]);
+      if (cubic) yield [j, cubic];
+    }
+  });
+
+  // The joints between them, put back where line and arc really touch.
+  const joints = merged.map((seg) => pts[at[seg.from]]);
+  const count = merged.length;
+  for (let k = 0; k < count && count > 1; k += 1) {
+    const before = merged[(k - 1 + count) % count];
+    const after = merged[k];
+    const touch = touchPoint(before, after, joints, k, count);
+    if (touch) joints[k] = touch;
+  }
+  const segments = merged.map((s, k) => {
+    const from = joints[k];
+    const end = joints[(k + 1) % count];
+    if (s.type === 'line') return { type: 'line', end: snapPoint(end) };
+    if (s.type === 'cubic') return { type: 'cubic', c: s.c.map(snapPoint), end: snapPoint(end) };
+    return arcSegment(from, { ...s, end });
+  });
+  return { start: snapPoint(joints[0]), segments };
 }
 
 /** Region (Clipper contours) -> single `d` string using the even-odd rule. */
 export function regionToPathData(region) {
-  const parts = [];
-  for (const contour of region ?? []) {
-    const d = contourToPath(fromClipper(contour));
-    if (d) parts.push(d);
-  }
-  return parts.join('');
+  return packContours((region ?? []).map((c) => traceContour(fromClipper(c))).filter(Boolean));
 }

@@ -1,0 +1,20 @@
+{
+  "noClose": true,
+  "base": "dna",
+  "off": false,
+  "slash": true,
+  "extra": [
+    "M8 3.333L20 15.333V20L8 8z",
+    "M9.5 14.167L14 18.667V13.2H9.5z"
+  ],
+  "layers": [
+    {
+      "units": [
+        10,
+        11
+      ],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "noClose": true,
+  "extra": [
+    "M3.5 12a8.5 8.5 0 1 0 17 0a8.5 8.5 0 1 0 -17 0z",
+    "M12 2v20",
+    "M2 12h20",
+    "M5 5l14 14",
+    "M19 5L5 19",
+    "M8.25 12a3.75 3.75 0 1 0 7.5 0a3.75 3.75 0 1 0 -7.5 0z",
+    "M10.75 12a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0z"
+  ],
+  "layers": [
+    {"units":[0],"mode":"fill"},
+    {"units":[10],"mode":"carve","area":true},
+    {"units":[11,12,13,14],"mode":"stroke"},
+    {"units":[15],"mode":"fill","area":true},
+    {"units":[16],"mode":"carve","area":true}
+  ]
+}

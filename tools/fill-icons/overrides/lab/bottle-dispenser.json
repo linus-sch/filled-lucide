@@ -1,1 +1,22 @@
-{ "layers": [ { "units": [5, 4], "mode": "fill" }, { "units": [0, 1, 2, 3], "mode": "stroke" } ] }
+{
+  "noClose": true,
+  "extra": [
+    "M4 8.25H18V9.75H4z",
+    "M10 6h2a1 1 0 0 1 1 1v3H9V7a1 1 0 0 1 1-1z"
+  ],
+  "layers": [
+    {
+      "units": [5, 8],
+      "mode": "fill"
+    },
+    {
+      "units": [7],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [0, 1, 2, 3],
+      "mode": "stroke"
+    }
+  ]
+}

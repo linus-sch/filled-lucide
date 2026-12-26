@@ -1,3 +1,46 @@
 {
-  "stems": false
+  "noClose": true,
+  "extra": [
+    "M12 8.5c3 0 5 2.6 5 5.5 0 5.8-5 8-5 8s-5-2.2-5-8c0-2.9 2-5.5 5-5.5z",
+    "M5.3 11H18.7V12.75H5.3z",
+    "M5 15.75H19V17.5H5z",
+    "M8.1 5.25A4 4 0 0 1 15.9 5.25V6.25H8.1z",
+    "M6.4 4H17.6V9H6.4z"
+  ],
+  "layers": [
+    {
+      "units": [3],
+      "mode": "fill"
+    },
+    {
+      "units": [11],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [7],
+      "mode": "fill",
+      "gap": 1.5
+    },
+    {
+      "units": [8, 9],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [10],
+      "mode": "carve",
+      "area": true,
+      "grow": 1.25
+    },
+    {
+      "units": [10],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [0, 1],
+      "mode": "stroke"
+    }
+  ]
 }

@@ -1,0 +1,11 @@
+{
+  "base": "flask-conical",
+  "off": false,
+  "slash": true,
+  "extra": [
+    "M15.5 12.4L19 12.4L19 15.4Z"
+  ],
+  "layers": [
+    { "units": [6], "mode": "carve", "area": true }
+  ]
+}

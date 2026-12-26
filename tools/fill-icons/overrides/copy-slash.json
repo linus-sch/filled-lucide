@@ -1,16 +1,5 @@
 {
   "base": "copy",
-  "move": [
-    {
-      "units": [
-        0
-      ],
-      "to": [
-        14,
-        14
-      ]
-    }
-  ],
   "layers": [
     {
       "units": [

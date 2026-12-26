@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "units": [1],
+      "mode": "fill"
+    },
+    {
+      "units": [0],
+      "mode": "stroke"
+    },
+    {
+      "units": [2, 3],
+      "mode": "cut"
+    }
+  ]
+}

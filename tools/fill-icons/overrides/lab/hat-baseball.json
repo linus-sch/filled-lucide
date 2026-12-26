@@ -1,1 +1,25 @@
-{ "layers": [ { "units": [1], "mode": "fill" }, { "units": [2], "mode": "cut" }, { "units": [0], "mode": "stroke" }, { "units": [3], "mode": "fill", "gap": true } ] }
+{
+  "extra": [
+    "M8.5 14V10.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V14z"
+  ],
+  "layers": [
+    {
+      "units": [1],
+      "mode": "fill"
+    },
+    {
+      "units": [4],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [0],
+      "mode": "stroke"
+    },
+    {
+      "units": [3],
+      "mode": "fill",
+      "gap": 1.5
+    }
+  ]
+}

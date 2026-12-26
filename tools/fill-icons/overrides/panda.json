@@ -1,0 +1,7 @@
+{
+  "layers": [
+    { "units": [3], "mode": "fill" },
+    { "units": [0], "mode": "carve" },
+    { "units": [1, 5], "mode": "carve", "gap": 0.75 }
+  ]
+}

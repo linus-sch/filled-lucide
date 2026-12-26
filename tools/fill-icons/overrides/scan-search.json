@@ -1,0 +1,8 @@
+{
+  "noClose": true,
+  "extra": ["M8.25 11.25a3 3 0 1 0 6 0a3 3 0 1 0-6 0z", "M11.25 11.25l5 5"],
+  "layers": [
+    { "units": [6], "mode": "fill" },
+    { "units": [0, 1, 2, 3, 7], "mode": "stroke" }
+  ]
+}

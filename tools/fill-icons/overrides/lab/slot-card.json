@@ -1,0 +1,33 @@
+{
+  "noClose": true,
+  "extra": [
+    "M4 4h16a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z",
+    "M5.25 7.5h13.5a1 1 0 0 1 1 1a1 1 0 0 1-1 1H5.25a1 1 0 0 1-1-1a1 1 0 0 1 1-1z",
+    "M5.5 9h13v6h-13z",
+    "M7 9.5h6l4 4V18a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"
+  ],
+  "layers": [
+    {
+      "units": [
+        3
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        4,
+        5
+      ],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [
+        6
+      ],
+      "mode": "fill",
+      "area": true
+    }
+  ]
+}

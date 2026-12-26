@@ -1,22 +1,9 @@
 {
   "base": "file",
   "move": [
-    {
-      "units": [
-        2
-      ],
-      "to": [
-        12,
-        13.5
-      ]
-    }
+    { "units": [2], "to": [12,13.75], "scale": 1.25 }
   ],
   "layers": [
-    {
-      "units": [
-        2
-      ],
-      "mode": "carve"
-    }
+    { "units": [2], "mode": "carve", "area": true }
   ]
 }

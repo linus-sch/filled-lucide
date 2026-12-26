@@ -1,0 +1,14 @@
+{
+  "extra": [
+    "M10 12.5v6",
+    "M14 12.5v6"
+  ],
+  "noClose": true,
+  "close": [2],
+  "layers": [
+    { "units": [2], "mode": "fill" },
+    { "units": [3], "mode": "stroke", "gap": 1.5 },
+    { "units": [4], "mode": "stroke" },
+    { "units": [5, 6], "mode": "cut" }
+  ]
+}

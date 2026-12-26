@@ -1,1 +1,8 @@
-{"extra":["M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"],"layers":[{"units":[1],"mode":"fill"},{"units":[2],"mode":"stroke"}]}
+{
+  "extra": ["M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2", "M5.5 4H7v18H5.5z", "M17 4h1.5v18H17z"],
+  "layers": [
+    { "units": [1], "mode": "fill" },
+    { "units": [3, 4], "mode": "carve", "area": true },
+    { "units": [2], "mode": "stroke" }
+  ]
+}

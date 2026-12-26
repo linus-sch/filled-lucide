@@ -1,0 +1,12 @@
+{
+  "noClose": true,
+  "extra": [
+    "M13.5 2h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1a.5.5 0 0 1-.5-.5v-8a.5.5 0 0 1 .5-.5z",
+    "M19 2h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1a.5.5 0 0 1-.5-.5v-8a.5.5 0 0 1 .5-.5z"
+  ],
+  "layers": [
+    { "units": [4, 5], "mode": "fill" },
+    { "units": [6, 7], "mode": "fill", "area": true },
+    { "units": [2, 3], "mode": "stroke" }
+  ]
+}

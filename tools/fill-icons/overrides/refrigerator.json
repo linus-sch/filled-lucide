@@ -1,0 +1,10 @@
+{
+  "extra": [
+    "M15 5v1.5",
+    "M15 13.5v2.5"
+  ],
+  "layers": [
+    { "units": [0], "mode": "fill" },
+    { "units": [1, 3, 4], "mode": "cut" }
+  ]
+}

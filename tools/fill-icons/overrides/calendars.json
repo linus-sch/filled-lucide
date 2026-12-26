@@ -1,1 +1,12 @@
-{"noClose":true,"extra":["M8 8h14v7a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z"],"layers":[{"units":[1,3],"mode":"stroke"},{"units":[0,2,4,5],"mode":"stroke"},{"units":[6],"mode":"fill"}]}
+{
+  "noClose": true,
+  "extra": [
+    "M8 8h14v7a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z",
+    "M4 7H5.5V15A4.5 4.5 0 0 0 10 19.5H17V20A3 3 0 0 1 14 23H4A3 3 0 0 1 1 20V10A3 3 0 0 1 4 7z"
+  ],
+  "layers": [
+    {"units":[5,4,0,2],"mode":"stroke"},
+    {"units":[6],"mode":"fill"},
+    {"units":[7],"mode":"fill","area":true}
+  ]
+}

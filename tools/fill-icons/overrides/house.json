@@ -1,7 +1,21 @@
 {
-  "close": [0],
+  "noClose": true,
+  "extra": [
+    "M8 24V13a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v11z"
+  ],
   "layers": [
-    { "units": [1], "mode": "fill" },
-    { "units": [0], "mode": "carve" }
+    {
+      "units": [
+        1
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        2
+      ],
+      "mode": "carve",
+      "area": true
+    }
   ]
 }

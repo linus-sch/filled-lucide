@@ -1,7 +1,9 @@
 {
   "noClose": true,
+  "extra": ["M8 14.8c3.5-.8 6.25-2.8 8-6.05"],
   "layers": [
     { "units": [0], "mode": "fill" },
-    { "units": [1], "mode": "stroke" }
+    { "units": [1], "mode": "stroke" },
+    { "units": [2], "mode": "cut" }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "noClose": true,
+  "off": false,
+  "slash": true,
+  "extra": [
+    "M14 19v-7C14 6 9 2 8 2S2 6 2 12v7h12z",
+    "M14 19h2a2 2 0 0 0 2-2V8a2 2 0 0 1 4 0v9",
+    "M14 14.5 17.5 18 14 18z"
+  ],
+  "layers": [
+    {
+      "units": [9],
+      "mode": "fill"
+    },
+    {
+      "units": [11],
+      "mode": "fill"
+    },
+    {
+      "units": [10, 8],
+      "mode": "stroke"
+    },
+    {
+      "units": [3, 5, 6],
+      "mode": "cut"
+    }
+  ]
+}

@@ -1,8 +1,12 @@
 {
-  "close": [1],
-  "extra": ["M5 7h14"],
+  "noClose": true,
+  "extra": [
+    "M3 7h18",
+    "M9.5 12h5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z"
+  ],
   "layers": [
     { "units": [1, 2], "mode": "fill" },
-    { "units": [3], "mode": "cut" }
+    { "units": [3], "mode": "cut" },
+    { "units": [4], "mode": "carve", "area": true }
   ]
 }

@@ -1,8 +1,1 @@
-{
-  "base": "clipboard",
-  "move": [{ "units": [0, 3], "to": [12, 14], "scale": 0.7 }],
-  "layers": [
-    { "units": [3], "mode": "carve" },
-    { "units": [0], "mode": "stroke" }
-  ]
-}
+{"base":"clipboard","extra":["M12 9.25a5.25 5.25 0 1 1 0 10.5a5.25 5.25 0 1 1 0 -10.5z","M12 12v2.5l1.75 1"],"layers":[{"units":[5],"mode":"carve","area":true},{"units":[6],"mode":"stroke"}]}

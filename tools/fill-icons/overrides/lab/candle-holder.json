@@ -1,9 +1,10 @@
 {
+  "noClose": true,
   "extra": [
     "M2 18h16a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z",
     "M18 16a2 2 0 1 0 4 0 2 2 0 1 0-4 0z",
     "M18 18h2",
-    "M7 15.9h6v1.1H7z"
+    "M8 10H12a1 1 0 0 1 1 1V14.75a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1z"
   ],
   "layers": [
     {
@@ -11,21 +12,13 @@
       "mode": "fill"
     },
     {
-      "units": [4, 5],
+      "units": [4, 5, 2],
       "mode": "stroke"
-    },
-    {
-      "units": [0],
-      "mode": "fill"
     },
     {
       "units": [6],
-      "mode": "carve",
+      "mode": "fill",
       "area": true
-    },
-    {
-      "units": [2],
-      "mode": "stroke"
     }
   ]
 }

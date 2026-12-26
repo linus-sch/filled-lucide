@@ -1,8 +1,1 @@
-{
-  "base": "clipboard",
-  "move": [{ "units": [3, 4], "to": [12, 14], "scale": 0.9 }],
-  "layers": [
-    { "units": [4], "mode": "carve", "area": true, "grow": 0.35 },
-    { "units": [3], "mode": "cut" }
-  ]
-}
+{"base":"clipboard","extra":["M8 19h8"],"move":[{"units":[4],"to":[12.5,11.75],"scale":0.75}],"layers":[{"units":[4],"mode":"carve","area":true,"grow":0.35},{"units":[5],"mode":"cut"}]}

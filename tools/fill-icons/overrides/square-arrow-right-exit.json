@@ -1,0 +1,16 @@
+{
+  "base": "square",
+  "extra": [
+    "M9 12h13",
+    "M18 8l4 4-4 4"
+  ],
+  "layers": [
+    {
+      "units": [
+        3,
+        4
+      ],
+      "mode": "cut"
+    }
+  ]
+}

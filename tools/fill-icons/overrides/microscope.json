@@ -1,9 +1,13 @@
 {
   "noClose": true,
   "close": [5],
+  "extra": [
+    "M9.25 12h1.5a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1a1 1 0 0 1 1-1z"
+  ],
   "layers": [
-    { "units": [0, 1, 2, 3], "mode": "stroke" },
     { "units": [5], "mode": "fill" },
-    { "units": [4], "mode": "fill", "gap": true }
+    { "units": [4], "mode": "fill", "gap": 1.5 },
+    { "units": [0, 1, 2], "mode": "stroke" },
+    { "units": [6], "mode": "fill", "area": true }
   ]
 }

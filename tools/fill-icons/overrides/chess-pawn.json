@@ -1,0 +1,13 @@
+{
+  "extra": [
+    "M0 17h24v7H0z",
+    "M4 20.75A1.75 1.75 0 0 1 5.75 19L18.25 19A1.75 1.75 0 0 1 20 20.75L20 21.25A1.75 1.75 0 0 1 18.25 23L5.75 23A1.75 1.75 0 0 1 4 21.25Z",
+    "M9.5 10L8 18h8l-1.5-8z"
+  ],
+  "layers": [
+    { "units": [4, 7], "mode": "fill" },
+    { "units": [2], "mode": "stroke" },
+    { "units": [5], "mode": "carve", "area": true },
+    { "units": [6], "mode": "fill", "area": true }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "noClose": true,
+  "close": [1],
+  "extra": [
+    "M0 6.25H8.4V7.75H0z"
+  ],
+  "layers": [
+    {
+      "units": [3],
+      "mode": "fill"
+    },
+    {
+      "units": [2],
+      "mode": "stroke",
+      "gap": 1.25
+    },
+    {
+      "units": [0, 1],
+      "mode": "fill"
+    },
+    {
+      "units": [9],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [4, 5, 6, 7, 8],
+      "mode": "stroke"
+    }
+  ]
+}

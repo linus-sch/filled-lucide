@@ -1,2 +1,21 @@
-{ "close": [{"unit": 3, "via": [[22, 5], [2, 5]]}, {"unit": 5, "via": [[2, 14], [22, 14]]}],
-  "layers": [ { "units": [3, 4, 5], "mode": "fill" }, { "units": [0, 1], "mode": "stroke" }, { "units": [2, 6], "mode": "cut" } ] }
+{
+  "noClose": true,
+  "extra": [
+    "M1.5 4H4.75V10.25H1.5z",
+    "M6.5 4H20.5a2.5 2.5 0 0 1 2.5 2.5V10.25H6.5z",
+    "M1.5 13.75H4.75V20H1.5z",
+    "M6.5 13.75H23V20H6.5z",
+    "M22 7v15"
+  ],
+  "layers": [
+    {
+      "units": [7, 8, 9, 10],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [0, 11],
+      "mode": "stroke"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"noClose":true,"close":[{"unit":1,"via":[[7,18]]}],"layers":[{"units":[1,0],"mode":"fill"},{"units":[2,3,4],"mode":"cut"}]}
+{
+  "noClose": true,
+  "close": [{"unit":1,"via":[[7,18]]}],
+  "extra": [
+    "M0 17h24v7H0z",
+    "M4 20.75A1.75 1.75 0 0 1 5.75 19L18.25 19A1.75 1.75 0 0 1 20 20.75L20 21.25A1.75 1.75 0 0 1 18.25 23L5.75 23A1.75 1.75 0 0 1 4 21.25Z",
+    "M8.9 6.5a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0Z"
+  ],
+  "layers": [
+    { "units": [1], "mode": "fill" },
+    { "units": [4], "mode": "cut" },
+    { "units": [7], "mode": "carve", "area": true },
+    { "units": [5], "mode": "carve", "area": true },
+    { "units": [6], "mode": "fill", "area": true }
+  ]
+}

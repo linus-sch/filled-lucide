@@ -1,1 +1,1 @@
-{"base":"circle","move":[{"units":[1,2],"to":[12,12],"scale":0.7}],"layers":[{"units":[1,2],"mode":"cut"}]}
+{"noClose":true,"extra":["M11.5 21.9875V11.5H21.9875A10 10 0 1 0 11.5 21.9875z","M14.5 14.5L22 22","M16 22H22V16"],"layers":[{"units":[3],"mode":"fill"},{"units":[4,5],"mode":"stroke"}]}

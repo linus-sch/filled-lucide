@@ -1,8 +1,1 @@
-{
-  "base": "book",
-  "move": [{ "units": [1, 2, 4], "to": [12, 9] }],
-  "layers": [
-    { "units": [4], "mode": "carve" },
-    { "units": [1, 2], "mode": "cut" }
-  ]
-}
+{"base":"book","extra":["M11.5 9a2.25 2.25 0 1 1 0 4.5a2.25 2.25 0 1 1 0-4.5z","M11.5 9V4.25","M11.5 6.25h2.5"],"layers":[{"units":[5,6,7],"mode":"cut"}]}

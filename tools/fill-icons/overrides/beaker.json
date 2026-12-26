@@ -1,1 +1,13 @@
-{"extra":["M6 3h12v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"],"layers":[{"units":[3],"mode":"fill"},{"units":[0],"mode":"stroke"}]}
+{
+  "extra": [
+    "M6 3h12v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z",
+    "M18 9h-3",
+    "M18 13h-3",
+    "M18 17h-3"
+  ],
+  "layers": [
+    {"units": [3], "mode": "fill"},
+    {"units": [0], "mode": "stroke"},
+    {"units": [4, 5, 6], "mode": "cut"}
+  ]
+}

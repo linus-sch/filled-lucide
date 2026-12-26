@@ -1,0 +1,40 @@
+{
+  "off": false,
+  "slash": true,
+  "noClose": true,
+  "extra": [
+    "M6 8h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z",
+    "M4 12H2.5A1.5 1.5 0 0 0 1 13.5v1A1.5 1.5 0 0 0 2.5 16H4z",
+    "M20 12h1.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5H20z",
+    "M12 8V4H8"
+  ],
+  "layers": [
+    {
+      "units": [
+        7
+      ],
+      "mode": "fill"
+    },
+    {
+      "units": [
+        8,
+        9
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        10
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        5
+      ],
+      "mode": "cut",
+      "gap": 0.25
+    }
+  ]
+}

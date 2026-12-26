@@ -1,0 +1,34 @@
+{
+  "noClose": true,
+  "extra": [
+    "M3 5h18a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z",
+    "M-0.5 4h3l12 12h-3z",
+    "M9.5 4h3l12 12h-3z"
+  ],
+  "layers": [
+    {
+      "units": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        8
+      ],
+      "mode": "fill",
+      "area": true
+    },
+    {
+      "units": [
+        9,
+        10
+      ],
+      "mode": "carve",
+      "area": true
+    }
+  ]
+}

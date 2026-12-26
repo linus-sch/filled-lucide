@@ -1,3 +1,17 @@
 {
-  "slash": "reverse"
+  "off": false,
+  "slash": "reverse",
+  "base": "phone",
+  "extra": [
+    "M8.35 9.75h3.15V11l-2 1.5H8.35z"
+  ],
+  "layers": [
+    {
+      "units": [
+        3
+      ],
+      "mode": "carve",
+      "area": true
+    }
+  ]
 }

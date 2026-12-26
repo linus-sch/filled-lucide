@@ -1,0 +1,23 @@
+{
+  "noClose": true,
+  "extra": [
+    "M12 6.43 3.5 21h17z",
+    "M12 15 16.6 23.5H7.4z"
+  ],
+  "layers": [
+    {
+      "units": [4],
+      "mode": "fill"
+    },
+    {
+      "units": [0, 1, 3],
+      "mode": "stroke"
+    },
+    {
+      "units": [5],
+      "mode": "carve",
+      "area": true,
+      "grow": 0.5
+    }
+  ]
+}

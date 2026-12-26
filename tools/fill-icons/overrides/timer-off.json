@@ -1,0 +1,12 @@
+{
+  "noClose": true,
+  "extra": [
+    "M12 6a8 8 0 1 1 0 16a8 8 0 1 1 0 -16z"
+  ],
+  "off": false,
+  "slash": true,
+  "layers": [
+    { "units": [5], "mode": "fill" },
+    { "units": [0], "mode": "stroke" }
+  ]
+}

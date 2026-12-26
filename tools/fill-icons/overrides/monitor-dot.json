@@ -1,9 +1,12 @@
 {
-  "noClose": true,
-  "close": [{ "unit": 1, "via": [[20, 3], [22, 5]] }],
+  "base": "monitor",
   "layers": [
-    { "units": [1], "mode": "fill" },
-    { "units": [0, 2], "mode": "stroke" },
-    { "units": [3], "mode": "fill", "gap": true }
+    {
+      "units": [
+        3
+      ],
+      "mode": "fill",
+      "gap": 1.5
+    }
   ]
 }

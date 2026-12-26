@@ -60,6 +60,10 @@ export const intersection = (a, b) => {
   return clip('intersection', a, b);
 };
 
+/** Contours as an even-odd region, the way the written path is painted. */
+export const evenOdd = (contours) =>
+  contours.length ? clip('union', contours, EMPTY, 'evenOdd') : EMPTY;
+
 /** Union treating every contour as a filled outline (drops interior holes). */
 export function fillHoles(region) {
   if (!region || !region.length) return EMPTY;

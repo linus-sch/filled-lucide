@@ -1,0 +1,12 @@
+{
+  "noClose": true,
+  "close": [0],
+  "extra": [
+    "M15 16l-3-3"
+  ],
+  "layers": [
+    { "units": [1], "mode": "fill" },
+    { "units": [0], "mode": "fill", "gap": 1.5 },
+    { "units": [2, 3], "mode": "cut" }
+  ]
+}

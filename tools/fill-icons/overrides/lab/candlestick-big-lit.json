@@ -1,1 +1,17 @@
-{ "extra": ["M12 10v4"], "layers": [ {"units":[0,1],"mode":"fill"}, {"units":[4],"mode":"stroke"} ] }
+{
+  "base": "candlestick-big",
+  "noClose": true,
+  "extra": [
+    "M12 10v3"
+  ],
+  "layers": [
+    {
+      "units": [0],
+      "mode": "fill"
+    },
+    {
+      "units": [3, 4],
+      "mode": "stroke"
+    }
+  ]
+}

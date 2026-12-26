@@ -2,7 +2,6 @@
   "close": [0, 1, 2],
   "layers": [
     { "units": [0], "mode": "fill" },
-    { "units": [1, 2], "mode": "fill" },
-    { "units": [3], "mode": "fill", "gap": true }
+    { "units": [1, 2, 3], "mode": "fill", "gap": 1.5 }
   ]
 }

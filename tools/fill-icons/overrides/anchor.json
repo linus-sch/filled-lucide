@@ -1,1 +1,24 @@
-{"keepOutline":true}
+{
+  "noClose": true,
+  "extra": [
+    "M3 12a9 9 0 0 0 18 0A10.11 10.11 0 0 1 3 12z"
+  ],
+  "layers": [
+    {
+      "units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "stroke"
+    },
+    {
+      "units": [
+        4
+      ],
+      "mode": "fill",
+      "area": true
+    }
+  ]
+}

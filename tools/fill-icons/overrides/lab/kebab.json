@@ -1,1 +1,21 @@
-{"layers":[{"units":[1],"mode":"fill"},{"units":[2],"mode":"cut"},{"units":[0,4],"mode":"stroke"}]}
+{
+  "extra": [
+    "M5.53 10.47 13.53 18.47 12.47 19.53 4.47 11.53z",
+    "M4 20 12 12"
+  ],
+  "layers": [
+    {
+      "units": [1],
+      "mode": "fill"
+    },
+    {
+      "units": [5],
+      "mode": "carve",
+      "area": true
+    },
+    {
+      "units": [0, 4, 6],
+      "mode": "stroke"
+    }
+  ]
+}

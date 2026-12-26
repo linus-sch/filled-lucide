@@ -1,25 +1,14 @@
 {
   "base": "file",
-  "move": [
-    {
-      "units": [
-        2,
-        3
-      ],
-      "to": [
-        12,
-        13.5
-      ],
-      "scale": 0.8
-    }
+  "noClose": true,
+  "extra": [
+    "M-1 7.75H7.5v10.5H-1z",
+    "M12 13H2",
+    "M5 10l-3 3 3 3"
   ],
   "layers": [
-    {
-      "units": [
-        2,
-        3
-      ],
-      "mode": "cut"
-    }
+    { "units": [4], "mode": "carve", "area": true },
+    { "units": [5], "mode": "stroke", "gap": 1.5 },
+    { "units": [6], "mode": "stroke" }
   ]
 }

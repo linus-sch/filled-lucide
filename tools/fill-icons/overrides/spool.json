@@ -1,7 +1,14 @@
 {
-  "extra": ["M8 10.27 16 7.95", "M8 16.05 16 13.73"],
+  "noClose": true,
+  "extra": [
+    "M4 2h16a2 2 0 0 1 0 4H4a2 2 0 0 1 0-4z",
+    "M4 18h16a2 2 0 0 1 0 4H4a2 2 0 0 1 0-4z",
+    "M5 5h14v14H5z",
+    "M4 10.4 20 7.8V9.4L4 12z",
+    "M4 14.6 20 12V13.6L4 16.2z"
+  ],
   "layers": [
-    { "units": [0, 1], "mode": "auto" },
-    { "units": [2, 3], "mode": "cut" }
+    { "units": [2, 3, 4], "mode": "fill", "area": true },
+    { "units": [5, 6], "mode": "carve", "area": true }
   ]
 }

@@ -1,6 +1,11 @@
 {
+  "extra": [
+    "M16.29 3.385 8.25 19.485 6.91 18.815 14.95 2.715z"
+  ],
+  "noClose": true,
   "layers": [
     { "units": [3], "mode": "fill" },
-    { "units": [4, 0, 1, 2], "mode": "stroke" }
+    { "units": [5], "mode": "carve", "area": true },
+    { "units": [0, 1, 2, 4], "mode": "stroke" }
   ]
 }

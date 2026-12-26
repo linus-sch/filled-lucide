@@ -64,6 +64,7 @@ docs/public/og/**
 !docs/public/og/general.png
 
 # Filled variant build output
+proposal
 deploy/public
 .wrangler
 preview

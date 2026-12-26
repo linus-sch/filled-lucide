@@ -1,1 +1,23 @@
-{"layers":[{"units":[2],"mode":"fill"},{"units":[0,3],"mode":"stroke"}]}
+{
+  "noClose": true,
+  "close": [2],
+  "extra": [
+    "M2 14v-4a3 3 0 0 1 3-3h3",
+    "M15 7h6v2c0 2-1.5 3.7-3.5 3.9z",
+    "M12 8v5"
+  ],
+  "layers": [
+    {
+      "units": [2, 5],
+      "mode": "fill"
+    },
+    {
+      "units": [4, 3],
+      "mode": "stroke"
+    },
+    {
+      "units": [6],
+      "mode": "cut"
+    }
+  ]
+}

@@ -1,1 +1,13 @@
-{"noClose":true,"layers":[{"units":[1],"mode":"fill"},{"units":[0],"mode":"cut"}]}
+{
+  "noClose": true,
+  "extra": [
+    "M11.418 12.828A0.6 0.6 0 0 1 12.582 12.828L15.25 23.5L8.75 23.5z",
+    "M2 6.75A0.75 0.75 0 0 1 2 5.25L22 5.25A0.75 0.75 0 0 1 22 6.75z",
+    "M2 19A0.75 0.75 0 0 1 2 17.5L22 17.5A0.75 0.75 0 0 1 22 19z"
+  ],
+  "layers": [
+    {"units":[1],"mode":"fill"},
+    {"units":[8],"mode":"carve","area":true},
+    {"units":[9,10],"mode":"carve","area":true}
+  ]
+}
